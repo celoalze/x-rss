@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>x-rss — feed RSS dos seus posts do X</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; max-width: 44rem; margin: 3rem auto; padding: 0 1rem; line-height: 1.55; }
+  h1 { font-size: 1.6rem; }
+  code, .url { font-family: ui-monospace, Consolas, monospace; }
+  .url-box { display: flex; gap: .5rem; flex-wrap: wrap; align-items: center; background: color-mix(in srgb, currentColor 8%, transparent); border-radius: .5rem; padding: .75rem 1rem; }
+  .url-box code { word-break: break-all; flex: 1; }
+  button { cursor: pointer; padding: .4rem .9rem; border-radius: .45rem; border: 1px solid color-mix(in srgb, currentColor 35%, transparent); background: transparent; color: inherit; }
+  a { color: inherit; }
+  .muted { opacity: .75; }
+</style>
+</head>
+<body>
+<h1>Feed RSS dos meus posts no X 📰</h1>
+<p>Este endereço entrega, em formato RSS, os posts mais recentes da conta. Cole a URL abaixo no seu leitor de RSS favorito (Feedly, Inoreader, NetNewsWire, Miniflux, FreshRSS…).</p>
+
+<div class="url-box">
+  <code id="feed-url">/rss.xml</code>
+  <button id="copy-btn" type="button">Copiar</button>
+  <a id="open-link" href="/rss.xml">abrir o feed</a>
+</div>
+
+<p class="muted">O feed é atualizado automaticamente em intervalos regulares (15/30/60 minutos, conforme a configuração). Leitores de RSS consultam no seu próprio ritmo — a plataforma não faz novas consultas à API do X a cada leitura.</p>
+
+<script>
+  var feedUrl = new URL('rss.xml', window.location.href).href;
+  document.getElementById('feed-url').textContent = feedUrl;
+  document.getElementById('open-link').href = feedUrl;
+  document.getElementById('copy-btn').addEventListener('click', function () {
+    navigator.clipboard.writeText(feedUrl).then(function () {
+      var btn = document.getElementById('copy-btn');
+      btn.textContent = 'Copiado ✓';
+      setTimeout(function () { btn.textContent = 'Copiar'; }, 2000);
+    });
+  });
+</script>
+</body>
+</html>

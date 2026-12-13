@@ -1,0 +1,7 @@
+# O rss.xml da raiz e o artefato do modo GitHub Pages. Na Vercel,
+# /rss.xml deve vir da funcao serverless (/api/rss), nao do arquivo estatico.
+rss.xml
+test/
+scripts/
+.github/
+data/

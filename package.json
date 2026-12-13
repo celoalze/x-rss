@@ -1,0 +1,22 @@
+{
+  "name": "x-rss",
+  "version": "1.0.0",
+  "description": "Gera um feed RSS dos seus posts no X/Twitter usando a API oficial, com cache e atualizacao incremental (since_id) para economizar leituras.",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "refresh": "node scripts/refresh.mjs",
+    "test": "node --test"
+  },
+  "keywords": [
+    "rss",
+    "twitter",
+    "x-api",
+    "vercel",
+    "github-actions"
+  ],
+  "license": "MIT"
+}
