@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "username": "CeloAlze",
+  "username": "celoalze",
   "userId": null,
   "author": {
     "name": "Celo Alze",
@@ -187,11 +187,157 @@
       "retweetOf": null,
       "quoted": null,
       "repliedTo": null
+    },
+    {
+      "id": "1136593895247278224",
+      "syntheticId": true,
+      "text": "Roblox is rolling out Build, its AI tool for creating games from text prompts, to eligible US players. Describe an idea and agents handle world, assets, and logic. Over 300,000 games already published in alpha markets. Global launch set for 2027.",
+      "createdAt": "2026-12-13T18:11:33.746Z",
+      "lang": null,
+      "authorUsername": "celoalze",
+      "authorName": null,
+      "media": [
+        {
+          "type": "photo",
+          "url": null,
+          "previewUrl": "https://pbs.twimg.com/ext_tw_video_thumb/2132069941134176256/pu/img/X7vv0YgQgKu7bPxA?format=jpg&name=medium",
+          "alt": null,
+          "width": null,
+          "height": null
+        }
+      ],
+      "metrics": null,
+      "urls": [],
+      "hashtags": [],
+      "mediaShortUrls": [],
+      "inReplyToId": null,
+      "retweetOf": null,
+      "quoted": null,
+      "repliedTo": null
+    },
+    {
+      "id": "1033310449975543028",
+      "syntheticId": true,
+      "text": "Roblox is introducing pre-roll ads before games load. Players can skip after 5 seconds. Roblox Plus subscribers avoid them completely.",
+      "createdAt": "2026-12-13T18:11:33.746Z",
+      "lang": null,
+      "authorUsername": "celoalze",
+      "authorName": null,
+      "media": [
+        {
+          "type": "photo",
+          "url": null,
+          "previewUrl": "https://pbs.twimg.com/ext_tw_video_thumb/2132025178179657728/pu/img/Qa_NRnQEbVwH8wM5?format=jpg&name=medium",
+          "alt": null,
+          "width": null,
+          "height": null
+        }
+      ],
+      "metrics": null,
+      "urls": [],
+      "hashtags": [],
+      "mediaShortUrls": [],
+      "inReplyToId": null,
+      "retweetOf": null,
+      "quoted": null,
+      "repliedTo": null
+    },
+    {
+      "id": "1032180599543668290",
+      "syntheticId": true,
+      "text": "Roblox is testing new material controls in Early Access. Creators can add gloss, depth, and tune finishes with Coat, occlusion, and SurfaceAppearance updates without re-uploading textures.",
+      "createdAt": "2026-12-13T18:11:33.746Z",
+      "lang": null,
+      "authorUsername": "celoalze",
+      "authorName": null,
+      "media": [
+        {
+          "type": "photo",
+          "url": null,
+          "previewUrl": "https://pbs.twimg.com/ext_tw_video_thumb/2132009531337052160/pu/img/AlKa1kka9-aBuHza?format=jpg&name=medium",
+          "alt": null,
+          "width": null,
+          "height": null
+        }
+      ],
+      "metrics": null,
+      "urls": [],
+      "hashtags": [],
+      "mediaShortUrls": [],
+      "inReplyToId": null,
+      "retweetOf": null,
+      "quoted": null,
+      "repliedTo": null
+    },
+    {
+      "id": "296637433356596251",
+      "syntheticId": true,
+      "text": "Roblox is introducing pre-roll video ads that play while games load. Players can skip after 5 seconds. Roblox Plus subscribers skip them entirely.",
+      "createdAt": "2026-12-13T18:11:33.746Z",
+      "lang": null,
+      "authorUsername": "celoalze",
+      "authorName": null,
+      "media": [
+        {
+          "type": "photo",
+          "url": null,
+          "previewUrl": "https://pbs.twimg.com/ext_tw_video_thumb/2132115555352023040/pu/img/JCOx3Ib4ecJiiHic?format=jpg&name=medium",
+          "alt": null,
+          "width": null,
+          "height": null
+        }
+      ],
+      "metrics": null,
+      "urls": [],
+      "hashtags": [],
+      "mediaShortUrls": [],
+      "inReplyToId": null,
+      "retweetOf": null,
+      "quoted": null,
+      "repliedTo": null
+    },
+    {
+      "id": "177456974467218694",
+      "syntheticId": true,
+      "text": "Roblox is introducing pre-roll video ads that play while games load. Short, mobile-first, skippable after 5 seconds. Creators share the revenue with no code needed. Roblox Plus users avoid them. Testing starts in selected groups and countries.",
+      "createdAt": "2026-12-13T18:11:33.746Z",
+      "lang": null,
+      "authorUsername": "celoalze",
+      "authorName": null,
+      "media": [
+        {
+          "type": "photo",
+          "url": null,
+          "previewUrl": "https://pbs.twimg.com/ext_tw_video_thumb/2132145703111516161/pu/img/TEjnmq8DcANF8h8W?format=jpg&name=medium",
+          "alt": null,
+          "width": null,
+          "height": null
+        }
+      ],
+      "metrics": null,
+      "urls": [],
+      "hashtags": [],
+      "mediaShortUrls": [],
+      "inReplyToId": null,
+      "retweetOf": null,
+      "quoted": null,
+      "repliedTo": null
     }
   ],
-  "lastFetchAt": "2026-12-13T03:42:25.989Z",
-  "lastSuccessAt": "2026-12-13T03:42:25.989Z",
+  "lastFetchAt": "2026-12-13T18:11:33.746Z",
+  "lastSuccessAt": "2026-12-13T18:11:33.746Z",
   "lastError": null,
-  "source": "ssr",
-  "sourceErrors": {}
+  "source": "jina",
+  "sourceErrors": {
+    "ssr": "SSR x.com/celoalze: HTTP 403 (bloqueio/bot-wall)",
+    "rss:nitter.poast.org": "fetch failed",
+    "rss:nitter.privacyredirect.com": "RSS https://nitter.privacyredirect.com/celoalze/rss: HTTP 403",
+    "rss:nitter.tiekoetter.com": "RSS https://nitter.tiekoetter.com/celoalze/rss: nao retornou RSS (anti-bot/bloqueio?)",
+    "rss:nuku.trabun.org": "RSS https://nuku.trabun.org/celoalze/rss: HTTP 403",
+    "rss:nitter.catsarch.com": "RSS https://nitter.catsarch.com/celoalze/rss: HTTP 429",
+    "rss:nitter.kareem.one": "fetch failed",
+    "rss:xcancel.com": "RSS https://xcancel.com/celoalze/rss: HTTP 451",
+    "guest": "Guest: nao consegui extrair o bearer do web client (defina X_GUEST_BEARER)",
+    "syndication": "Syndication: resposta vazia"
+  }
 }
