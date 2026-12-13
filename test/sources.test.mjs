@@ -3,6 +3,8 @@ import { test } from 'node:test';
 
 import { getConfig } from '../lib/config.mjs';
 import { refreshFeed } from '../lib/feed.mjs';
+import { mergeItems } from '../lib/feed.mjs';
+import { parseJinaProfile } from '../lib/sources/jina.mjs';
 import { legacyTweetToItem } from '../lib/sources/legacy.mjs';
 import { parseRssItems } from '../lib/sources/rssfeed.mjs';
 import { parseProfileSsr } from '../lib/sources/ssr.mjs';
@@ -128,6 +130,35 @@ test('Syndication: encontra tweet_results aninhados nas instructions', () => {
   assert.equal(items[0].text, 'via syndication');
   assert.equal(items[0].authorUsername, 'CeloAlze');
   assert.equal(items[0].metrics.likes, 7);
+});
+
+test('Jina: parseia bullets do markdown, ID sintetico estavel, sem data', () => {
+  const md = `# Celo Alze (@CeloAlze) on X
+
+Brazil
+
+## Celo Alze's posts
+
+*   primeiro post via jina  
+*   segundo com video [Video 6](blob:https://x.com/abc)![Image 3: Video thumbnail](https://pbs.twimg.com/ext_tw_video_thumb/1/pu/img/t.jpg)    
+`;
+  const items = parseJinaProfile(md, 'CeloAlze');
+  assert.equal(items.length, 2);
+  assert.match(items[0].id, /^\d+$/);
+  assert.equal(items[0].createdAt, null);
+  assert.equal(items[1].media[0].previewUrl, 'https://pbs.twimg.com/ext_tw_video_thumb/1/pu/img/t.jpg');
+  assert.doesNotMatch(items[1].text, /blob:/);
+  // estavel: mesmo texto -> mesmo id
+  assert.equal(parseJinaProfile(md, 'CeloAlze')[0].id, items[0].id);
+});
+
+test('mergeItems preserva createdAt existente quando a fonte nao traz data', () => {
+  const merged = mergeItems(
+    [slim({ id: '7', createdAt: '2026-01-01T00:00:00.000Z' })],
+    [slim({ id: '7', createdAt: null, text: 'mesmo post' })],
+    100,
+  );
+  assert.equal(merged[0].createdAt, '2026-01-01T00:00:00.000Z');
 });
 
 test('refreshFeed: cascata — primeira fonte falha, segunda assume; falha total mantem cache', async () => {

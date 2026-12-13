@@ -45,7 +45,7 @@ if (result.reason === 'error') {
     console.warn(
       `[x-rss] servindo cache com ${state.items.length} posts (ultimo sucesso: ${state.lastSuccessAt || 'nunca'})`,
     );
-    console.log('::warning title=x-rss::API do X falhou; feed mantido do cache.');
+    console.log('::warning title=x-rss::Todas as fontes falharam; feed mantido do cache.');
     process.exit(0);
   }
   console.error('[x-rss] sem cache utilizavel — verifique credenciais/cota.');

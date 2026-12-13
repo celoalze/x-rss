@@ -31,9 +31,10 @@ Hospedagem: **GitHub** (Actions a cada 15/30/60 min + Pages, recomendado) ou **V
 | `nitter` | RSS de instâncias do Nitter (lista padrão da wiki do projeto, configurável) — qualquer template RSS com `{username}` serve, incl. RSSHub próprio | grátis |
 | `guest` | Fluxo guest não-autenticado da API web v1.1 (activate + user_timeline) | grátis |
 | `syndication` | `cdn.syndication.twimg.com/timeline/profile` (embeds oficiais) | grátis |
+| `jina` | Leitor Jina (`r.jina.ai`) renderiza a página do perfil — funciona mesmo de IP de datacenter | grátis |
 | `official` | X API v2 com Bearer/Key+Secret — só entra se houver credencial configurada | **pago por leitura** |
 
-Estado observado em testes (13/dez/2026): o `ssr` respondeu com os 5 posts mais recentes do perfil; várias instâncias públicas do Nitter hoje estão atrás de anti-bot (Anubis/Cloudflare) e devolvem desafio em vez de RSS para clientes não-navegador — por isso a cadeia tenta várias e **registra o erro de cada fonte** no log/health. O que funciona pode variar conforme o IP de saída (residencial × datacenter da Vercel/GitHub) — se uma instância sua funcionar melhor, basta colocá-la em `NITTER_INSTANCES`.
+Estado observado em testes (13/dez/2026): do IP residencial, o `ssr` respondeu com os 5 posts mais recentes; do IP de datacenter do GitHub Actions, o X bloqueou o `ssr` (403) e várias instâncias do Nitter estão atrás de anti-bot (Anubis/Cloudflare) — nesse ambiente quem assumiu foi o `jina`. Por isso a cadeia tenta todas em ordem e **registra o erro de cada fonte** no log/health: o que funciona varia por IP de saída. Limitação do `jina`: o markdown não traz IDs nem datas — o ID vira um hash estável do texto e a data é a da primeira coleta (precisão ~ intervalo do polling). Se uma instância sua funcionar melhor, basta colocá-la em `NITTER_INSTANCES`.
 
 ### Mecânica do cache
 
@@ -76,7 +77,7 @@ Persistência real do cache na Vercel pede um armazenamento externo (filesystem 
 | Variável | Padrão | Descrição |
 |---|---|---|
 | `X_USERNAME` | — | Sua conta (sem `@`). **Obrigatório.** |
-| `FEED_SOURCES` | `ssr,nitter,guest,syndication` | Ordem das fontes. `official` entra sozinha no fim se houver credencial. |
+| `FEED_SOURCES` | `ssr,nitter,guest,syndication,jina` | Ordem das fontes. `official` entra sozinha no fim se houver credencial. |
 | `NITTER_INSTANCES` | lista da wiki | Templates RSS com `{username}`, separados por vírgula. Ex.: `https://instancia/{username}/rss` ou `https://meu-rsshub/twitter/user/{username}`. |
 | `X_GUEST_BEARER` | — | Bearer guest fixo (se a extração automática do web client falhar). |
 | `INCLUDE_REPLIES` | `false` | Incluir respostas na timeline? |
