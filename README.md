@@ -173,6 +173,7 @@ Isso atualiza `rss.xml` e `data/state.json` na raiz.
 - **Feed vazio na primeira vez** → rode o workflow manualmente (Actions → Run workflow) ou visite `/api/refresh` (Vercel, com segredo). Confira `/api/health` (Vercel) ou os logs da Action.
 - **401** → Bearer Token inválido/revogado: gere outro no Developer Portal. Se usar Key+Secret, confira os dois.
 - **403** → sem créditos/cota no pay-per-use, ou app sem permissão de leitura. Recarregue créditos no console; o feed segue servindo o cache até lá.
+  - Se o detalhe do erro for *"must use keys and tokens from a developer App that is attached to a Project"* (403 `client-not-enrolled`): o token veio de um App antigo/não vinculado a Project no [Developer Console](https://console.x.com) — esses são rejeitados mesmo recém-gerados. Crie um **App novo dentro de um Project** no console, copie o Bearer Token *desse* app (e garanta créditos no projeto) e atualize o secret `X_BEARER_TOKEN`.
 - **404** → `X_USERNAME` errado (sem `@`, sem espaços).
 - **"não atualiza nunca" no GitHub** → o agendamento só roda na branch padrão; confira se a Action está habilitada e os secrets/variables foram cadastrados (Bearer em *Secrets*, não em *Variables*).
 - **Deploy na Vercel falhou falando de cron** → você colocou intervalo menor que 1 dia num plano Hobby. Volte para o cron diário do `vercel.json` e use um agendador externo.
