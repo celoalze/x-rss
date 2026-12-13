@@ -65,7 +65,10 @@ let current = null;
 try {
   current = await readFile(rssPath, 'utf8');
 } catch {}
-if (current !== xml) {
+// lastBuildDate muda a cada geracao; ignora-lo na comparacao evita
+// reescrever (e commitar) o rss.xml em ciclos sem posts novos
+const stripBuildDate = (s) => s?.replace(/<lastBuildDate>[^<]*<\/lastBuildDate>/, '');
+if (stripBuildDate(current) !== stripBuildDate(xml)) {
   await writeFile(rssPath, xml, 'utf8');
   console.log(`[x-rss] rss.xml atualizado (${state.items.length} posts no cache)`);
 } else {

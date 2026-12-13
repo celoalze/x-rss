@@ -161,6 +161,32 @@ test('mergeItems preserva createdAt existente quando a fonte nao traz data', () 
   assert.equal(merged[0].createdAt, '2026-01-01T00:00:00.000Z');
 });
 
+test('mergeItems deduplica mesmo post entre fontes (ID real x sintetico)', () => {
+  // Cache passou pela Jina primeiro: item sintetico, sem metricas, texto sem t.co
+  const jinaItem = slim({
+    id: '9172635481029384756',
+    syntheticId: true,
+    text: 'Roblox testing coisa nova',
+    createdAt: null,
+    metrics: null,
+  });
+  // Depois o SSR traz o mesmo post: ID real, metricas e texto com t.co no fim
+  const ssrItem = slim({
+    id: '2131948477873635357',
+    text: 'Roblox testing coisa nova https://t.co/abc123',
+    createdAt: '2026-12-13T03:05:01.000Z',
+    metrics: { likes: 10, retweets: 2, replies: 1 },
+  });
+  const merged = mergeItems([jinaItem], [ssrItem], 100);
+  assert.equal(merged.length, 1);
+  assert.equal(merged[0].id, '2131948477873635357'); // o rico vence
+
+  // E o inverso nao rebaixa: sintetico novo nao substitui o real do cache
+  const merged2 = mergeItems([ssrItem], [{ ...jinaItem, text: 'Roblox testing coisa nova https://t.co/abc123' }], 100);
+  assert.equal(merged2.length, 1);
+  assert.equal(merged2[0].id, '2131948477873635357');
+});
+
 test('refreshFeed: cascata — primeira fonte falha, segunda assume; falha total mantem cache', async () => {
   const config = getConfig({ X_USERNAME: 'voce', FEED_SOURCES: 'ssr,nitter' });
   const store = new MemoryStore();

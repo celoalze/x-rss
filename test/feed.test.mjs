@@ -78,7 +78,7 @@ test('normalizeTweet expande RT e mapeia quote/midia', () => {
   assert.equal(quote.quoted.authorUsername, 'citado');
 });
 
-test('buildRssXml gera RSS valido com guid estavel e midia embutida', () => {
+test('buildRssXml gera RSS valido com guid estavel, so descricao+link (sem midia)', () => {
   const config = getConfig({ ...baseEnv });
   const item = normalizeTweet(
     {
@@ -119,10 +119,12 @@ test('buildRssXml gera RSS valido com guid estavel e midia embutida', () => {
   // O HTML do item vai escapado dentro de <description> (padrao RSS):
   // conferir a forma escapada e que o t.co virou a URL real
   assert.match(xml, /&lt;a href=&quot;https:\/\/example\.com\/artigo\?a=1&amp;amp;b=2&quot;&gt;example\.com\/artigo&lt;\/a&gt;/);
-  // t.co da foto some do texto; a foto vai como <img>
+  // t.co da foto some do texto; midia NAO vai pro feed (so descricao+link)
   assert.doesNotMatch(xml, /t\.co\/foto/);
-  assert.match(xml, /&lt;img src=&quot;https:\/\/pbs\.twimg\.com\/media\/f1\.jpg&quot;/);
-  assert.match(xml, /<enclosure url="https:\/\/pbs\.twimg\.com\/media\/f1\.jpg"/);
+  assert.doesNotMatch(xml, /<img/);
+  assert.doesNotMatch(xml, /<enclosure/);
+  assert.doesNotMatch(xml, /<media:content/);
+  assert.doesNotMatch(xml, /pbs\.twimg\.com/);
 });
 
 function fakePost(id, text, extra = {}) {
