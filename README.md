@@ -46,7 +46,7 @@ Observed behavior in tests (Dec 13, 2026): from a residential IP, `ssr` returned
 
 ### Feed content
 
-Deliberately minimal: **title + link + description only** — the post text (short links expanded, `@mentions`/`#hashtags` clickable) and the link to the post on X. No embedded media, metrics, or quote blocks. `guid` is the post URL (stable; readers never duplicate items) and `pubDate` is each post's real date when the source provides one.
+Deliberately minimal: **title + link + description only**. The description is the post's **plain text** — sanitized, with no generated HTML tags, images, or video (short links are expanded to their real URLs as plain text; media links are dropped). `guid` is the post URL (stable; readers never duplicate items) and `pubDate` is each post's real date when the source provides one.
 
 ---
 

@@ -116,9 +116,11 @@ test('buildRssXml gera RSS valido com guid estavel, so descricao+link (sem midia
   // texto escapado, nunca cru
   assert.doesNotMatch(xml, /oi <mundo>/);
   assert.match(xml, /oi &lt;mundo&gt; &amp; tchau/);
-  // O HTML do item vai escapado dentro de <description> (padrao RSS):
-  // conferir a forma escapada e que o t.co virou a URL real
-  assert.match(xml, /&lt;a href=&quot;https:\/\/example\.com\/artigo\?a=1&amp;amp;b=2&quot;&gt;example\.com\/artigo&lt;\/a&gt;/);
+  // Descricao em texto puro: nenhuma tag HTML gerada (<p>, <a>, <br>);
+  // o t.co vira a URL real como texto simples (escapada no XML)
+  assert.match(xml, /oi &lt;mundo&gt; &amp; tchau https:\/\/example\.com\/artigo\?a=1&amp;b=2/);
+  assert.doesNotMatch(xml, /&lt;p&gt;|&lt;a\s|&lt;br|&lt;img/);
+  assert.doesNotMatch(xml, /t\.co\//);
   // t.co da foto some do texto; midia NAO vai pro feed (so descricao+link)
   assert.doesNotMatch(xml, /t\.co\/foto/);
   assert.doesNotMatch(xml, /<img/);
