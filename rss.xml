@@ -1,11 +1,74 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:media="http://search.yahoo.com/mrss/">
   <channel>
-    <title>Posts no X</title>
-    <link>https://x.com</link>
-    <description>Ultimos posts no X/Twitter, gerados automaticamente.</description>
+    <title>Posts de @CeloAlze no X</title>
+    <link>https://x.com/CeloAlze</link>
+    <description>Ultimos posts de @CeloAlze no X/Twitter, gerados automaticamente.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Sun, 13 Dec 2026 03:15:52 GMT</lastBuildDate>
-
+    <lastBuildDate>Sun, 13 Dec 2026 03:38:34 GMT</lastBuildDate>
+    <item>
+      <title>Roblox is testing an early preview of Roblox Reality, an AI technology that adds visual details and more realism to game</title>
+      <link>https://x.com/CeloAlze/status/2131948477873635357</link>
+      <guid isPermaLink="true">https://x.com/CeloAlze/status/2131948477873635357</guid>
+      <pubDate>Sun, 13 Dec 2026 03:05:01 GMT</pubDate>
+      <dc:creator>@CeloAlze</dc:creator>
+      <description>&lt;p&gt;Roblox is testing an early preview of Roblox Reality, an AI technology that adds visual details and more realism to games. Access is limited to some Plus subscribers. The demo lasts 15 minutes, and the timer continues even when the effect is off. &lt;/p&gt;
+&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/ext_tw_video_thumb/2131948460542763008/pu/img/LgBsyXsMI8520Z1D.jpg&quot; alt=&quot;imagem do post&quot; loading=&quot;lazy&quot;&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://x.com/CeloAlze/status/2131948477873635357&quot;&gt;▶ assistir no X&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;♥ 0 · 🔁 0 · 💬 0&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://x.com/CeloAlze/status/2131948477873635357&quot;&gt;Ver post no X&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Roblox added Atmosphere.StartDistance so fog can begin a set distance from the camera. Nearby scenery stays clear while </title>
+      <link>https://x.com/CeloAlze/status/2131888588442800336</link>
+      <guid isPermaLink="true">https://x.com/CeloAlze/status/2131888588442800336</guid>
+      <pubDate>Sat, 12 Dec 2026 23:07:02 GMT</pubDate>
+      <dc:creator>@CeloAlze</dc:creator>
+      <description>&lt;p&gt;Roblox added Atmosphere.StartDistance so fog can begin a set distance from the camera. Nearby scenery stays clear while distant areas haze. Default is 0, so existing games stay the same until you set it in Lighting properties. &lt;/p&gt;
+&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HZX9X9HXwAAEpf9.jpg&quot; alt=&quot;imagem do post&quot; loading=&quot;lazy&quot;&gt;&lt;/p&gt;
+&lt;p&gt;♥ 0 · 🔁 0 · 💬 0&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://x.com/CeloAlze/status/2131888588442800336&quot;&gt;Ver post no X&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://pbs.twimg.com/media/HZX9X9HXwAAEpf9.jpg" type="image/jpeg" length="0"/>
+      <media:content url="https://pbs.twimg.com/media/HZX9X9HXwAAEpf9.jpg" medium="image" type="image/jpeg"/>
+    </item>
+    <item>
+      <title>Roblox is restricting games allowing free-form user creation to 16+. Covers PromptCreatePlatformContentAsync. Creators m</title>
+      <link>https://x.com/CeloAlze/status/2131828225181392968</link>
+      <guid isPermaLink="true">https://x.com/CeloAlze/status/2131828225181392968</guid>
+      <pubDate>Sat, 12 Dec 2026 19:07:10 GMT</pubDate>
+      <dc:creator>@CeloAlze</dc:creator>
+      <description>&lt;p&gt;Roblox is restricting games allowing free-form user creation to 16+. Covers PromptCreatePlatformContentAsync. Creators must disclose Free-Form User Creation in maturity guidelines or remove it. Stronger moderation options under review for early next year. &lt;/p&gt;
+&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HZXGeU8WQAATjMy.jpg&quot; alt=&quot;imagem do post&quot; loading=&quot;lazy&quot;&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HZXGeVCXQAIpLGd.jpg&quot; alt=&quot;imagem do post&quot; loading=&quot;lazy&quot;&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/media/HZXGeWIWYAAz48-.jpg&quot; alt=&quot;imagem do post&quot; loading=&quot;lazy&quot;&gt;&lt;/p&gt;
+&lt;p&gt;♥ 0 · 🔁 0 · 💬 0&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://x.com/CeloAlze/status/2131828225181392968&quot;&gt;Ver post no X&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://pbs.twimg.com/media/HZXGeU8WQAATjMy.jpg" type="image/jpeg" length="0"/>
+      <media:content url="https://pbs.twimg.com/media/HZXGeU8WQAATjMy.jpg" medium="image" type="image/jpeg"/>
+    </item>
+    <item>
+      <title>Roblox has added object interaction abilities to the Character Controller Library in Studio Beta. Avatars can now pick u</title>
+      <link>https://x.com/CeloAlze/status/2131782743646158855</link>
+      <guid isPermaLink="true">https://x.com/CeloAlze/status/2131782743646158855</guid>
+      <pubDate>Sat, 12 Dec 2026 16:06:27 GMT</pubDate>
+      <dc:creator>@CeloAlze</dc:creator>
+      <description>&lt;p&gt;Roblox has added object interaction abilities to the Character Controller Library in Studio Beta. Avatars can now pick up, throw, place, and use objects as default features for creators. &lt;/p&gt;
+&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/ext_tw_video_thumb/2131782736981508096/pu/img/1a77TsNBcmOkihE9.jpg&quot; alt=&quot;imagem do post&quot; loading=&quot;lazy&quot;&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://x.com/CeloAlze/status/2131782743646158855&quot;&gt;▶ assistir no X&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;♥ 0 · 🔁 0 · 💬 0&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://x.com/CeloAlze/status/2131782743646158855&quot;&gt;Ver post no X&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>New Avians added to the Furry Avatar Creator on Roblox. The tool now includes more bird-inspired options for detailed av</title>
+      <link>https://x.com/CeloAlze/status/2131738444820893834</link>
+      <guid isPermaLink="true">https://x.com/CeloAlze/status/2131738444820893834</guid>
+      <pubDate>Sat, 12 Dec 2026 13:10:25 GMT</pubDate>
+      <dc:creator>@CeloAlze</dc:creator>
+      <description>&lt;p&gt;New Avians added to the Furry Avatar Creator on Roblox. The tool now includes more bird-inspired options for detailed avian avatar designs, expanding customization for creators and players. &lt;/p&gt;
+&lt;p&gt;&lt;img src=&quot;https://pbs.twimg.com/ext_tw_video_thumb/2131738433957617664/pu/img/9Gwv3exzVB-FCgYB.jpg&quot; alt=&quot;imagem do post&quot; loading=&quot;lazy&quot;&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://x.com/CeloAlze/status/2131738444820893834&quot;&gt;▶ assistir no X&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;♥ 0 · 🔁 0 · 💬 0&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://x.com/CeloAlze/status/2131738444820893834&quot;&gt;Ver post no X&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
   </channel>
 </rss>

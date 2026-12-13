@@ -1,185 +1,113 @@
-# x-rss — seus posts do X/Twitter como RSS
+# x-rss — seus posts do X/Twitter como RSS, sem pagar pela API
 
-Uma ferramentinha zero-dependências que consulta **a API oficial do X** em intervalos regulares (15/30/60 min), guarda os posts num cache e publica um `rss.xml` válido para qualquer leitor (Feedly, Inoreader, NetNewsWire, FreshRSS, Miniflux…).
+Gera um `rss.xml` dos posts da sua conta usando **fontes gratuitas** (nenhum token pago): a página pública do perfil, RSS de instâncias Nitter/RSSHub, o fluxo guest da API web e o syndication oficial de embeds. A API v2 oficial continua suportada como última fonte, **se** um dia você tiver créditos nela (hoje ela é paga por leitura e nosso app de teste tomou 403 `client-not-enrolled` no plano Free legado).
 
-Pode ser hospedada **no GitHub** (Actions + Pages, caminho recomendado) ou **na Vercel** (funções serverless). Os dois modos usam exatamente o mesmo código de coleta.
+Hospedagem: **GitHub** (Actions a cada 15/30/60 min + Pages, recomendado) ou **Vercel** (funções serverless). O código é o mesmo nos dois modos.
+
+> ⚠️ Aviso honesto: fontes não-oficiais são frágeis por natureza — o X muda layout, coloca anti-bot, rotaciona endpoints. O desenho mitiga isso com **cadeia de fontes + cache**: se uma fonte cai, a próxima assume; se todas caem, o feed continua servindo os posts já conhecidos. Também pode violar os Termos do X para scraping — uso pessoal, por sua conta e risco.
 
 ---
-
-## ⚠️ E o plano gratuito da API? Vai servir?
-
-Resposta honesta, com o estado das coisas em 2026:
-
-- O **plano gratuito legado acabou**: ele tinha só **100 leituras/mês** (era um plano de escrita/teste, praticamente inútil para ler timeline). Em **fevereiro/2026** o X migrou todo mundo para **pay-per-use**: você compra créditos e paga por recurso lido — **US$ 0,005 por post lido** e **US$ 0,010 por perfil lido** (leitura dos *seus próprios* posts pode sair a US$ 0,001 — "Owned Reads"). Preços mudam; confira no [Developer Console](https://console.x.com). Quem estava no gratuito legado recebeu um voucher único de US$ 10.
-- **Por que esta ferramenta foi desenhada para caber no bolso:**
-  - Ela **não busca a timeline inteira a cada ciclo**. Guarda um `since_id` e pede só posts *mais novos* que o último visto. Post novo = leitura cobrada; ciclo sem post novo = **zero leituras**.
-  - O lookup `username → ID` é feito **uma vez** e cacheado (ou nem isso, se você informar `X_USER_ID`).
-  - Leitor de RSS **nunca** dispara chamada à API ao ler o feed: no modo GitHub ele lê um arquivo estático; na Vercel há cache + trava de intervalo (`REFRESH_INTERVAL_MINUTES`).
-  - A deduplicação diária do X (mesmo post lido duas vezes no mesmo dia UTC conta uma vez) é um bônus que esta arquitetura explora sem depender dela.
-- **Estimativa prática** (pay-per-use, ~3 posts/dia seus): só os posts novos contam → ~90 leituras/mês → **≈ US$ 0,09–0,45/mês**. A busca inicial é a maior despesa única: com `INITIAL_MAX_RESULTS=20` são 20 leituras *uma vez*.
-- Se a sua conta ainda estiver num limite legado minúsculo, comece com `INITIAL_MAX_RESULTS=10`, intervalo de 60 min, e monitore o consumo no console. Se os créditos acabarem, **o feed não quebra**: ele continua servindo o último cache (ver resiliência abaixo) e volta a atualizar quando você recarregar.
-- Configure um **limite de gastos** no Developer Console para nunca ter surpresa na fatura.
 
 ## Como funciona
 
 ```
                  a cada 15/30/60 min
- GitHub Actions ───────────────► scripts/refresh.mjs ──► API oficial do X
- (cron)                              │  since_id: só posts novos
+ GitHub Actions ───────────────► scripts/refresh.mjs ──► cadeia de fontes
+ (cron)                              │  ssr → nitter/rss → guest → syndication → official?
                                      ▼
-                          data/state.json (cache + since_id)
+                          data/state.json (cache, deduplicado por ID)
                                      ▼
                               rss.xml ──► GitHub Pages ──► seu leitor de RSS
 
- Vercel:  /rss.xml ─► função que serve do cache e só chama a API
+ Vercel:  /rss.xml ─► função que serve do cache e só tenta atualizar
                      se o cache estiver "velho" (intervalo configurável)
 ```
 
-## Resiliência ("não quebrar facilmente")
+## As fontes (nessa ordem, configurável via `FEED_SOURCES`)
 
-| Problema | O que acontece |
-|---|---|
-| API retorna 429 (rate limit) | Não insistimos. O erro é registrado e o feed continua servindo o cache. |
-| API retorna 5xx / timeout / rede caiu | Retry curto com backoff (3 tentativas) e, falhando, serve o cache velho. |
-| Créditos/cota esgotados (403) | O feed **continua no ar** com os últimos posts; volta a atualizar sozinho quando houver crédito. |
-| Post com `<`, `&`, aspas, emoji | Tudo é escapado na geração do XML — o feed nunca fica inválido. |
-| Deploy/cold start na Vercel | Sem cache em memória, a função faz uma busca e se reconstrói; funciona. |
-| Nada para atualizar | Nenhum commit vazio no GitHub (o histórico só ganha commits com post novo). |
-| Dependências quebrando | **Não há nenhuma.** Só `fetch` nativo do Node ≥ 20. Nada de `npm install` para apodrecer. |
+| Fonte | O que é | Custo |
+|---|---|---|
+| `ssr` | HTML público `https://x.com/<user>` (sem login) — os tweets recentes vêm embutidos no payload da página | grátis |
+| `nitter` | RSS de instâncias do Nitter (lista padrão da wiki do projeto, configurável) — qualquer template RSS com `{username}` serve, incl. RSSHub próprio | grátis |
+| `guest` | Fluxo guest não-autenticado da API web v1.1 (activate + user_timeline) | grátis |
+| `syndication` | `cdn.syndication.twimg.com/timeline/profile` (embeds oficiais) | grátis |
+| `official` | X API v2 com Bearer/Key+Secret — só entra se houver credencial configurada | **pago por leitura** |
 
-Propositalmente **não** usamos scraping (Nitter, syndication etc.): essas fontes mudam sem aviso e são exatamente o "quebra fácil" que você quer evitar. A API oficial + cache é o caminho chato e confiável. (Detalhe: em testes, o endpoint não-oficial de syndication retornou corpo vazio — mais um motivo.)
+Estado observado em testes (13/dez/2026): o `ssr` respondeu com os 5 posts mais recentes do perfil; várias instâncias públicas do Nitter hoje estão atrás de anti-bot (Anubis/Cloudflare) e devolvem desafio em vez de RSS para clientes não-navegador — por isso a cadeia tenta várias e **registra o erro de cada fonte** no log/health. O que funciona pode variar conforme o IP de saída (residencial × datacenter da Vercel/GitHub) — se uma instância sua funcionar melhor, basta colocá-la em `NITTER_INSTANCES`.
 
----
+### Mecânica do cache
 
-## Modo A — GitHub (recomendado, custo zero de hospedagem)
-
-Você só precisa de um repositório. O Actions roda a cada 30 min (configurável), commita o feed novo e o Pages publica.
-
-### Passo a passo
-
-1. **Crie o repositório** a partir desta pasta e envie o conteúdo:
-   ```bash
-   git init && git add . && git commit -m "x-rss" && git branch -M main
-   git remote add origin https://github.com/SEU_USUARIO/SEU_REPO.git
-   git push -u origin main
-   ```
-2. **Cadastre as credenciais** em *Settings → Secrets and variables → Actions*:
-   - *Secrets*: `X_BEARER_TOKEN` **ou** (`X_API_KEY` + `X_API_SECRET`) — veja "Credenciais" abaixo.
-   - *Variables*: `X_USERNAME` (seu @, sem o `@`). Opcional: `X_USER_ID`, `INCLUDE_REPLIES`, `INCLUDE_RETWEETS`, `INITIAL_MAX_RESULTS`.
-3. **Ative o GitHub Pages**: *Settings → Pages → Build and deployment → Source: Deploy from a branch → Branch: `main` / `/ (root)`*.
-4. **Dispare a primeira atualização**: *Actions → "Atualizar feed do X" → Run workflow*. Ele cria o primeiro `rss.xml` cheio.
-5. Pronto. URL do feed:
-   ```
-   https://SEU_USUARIO.github.io/SEU_REPO/rss.xml
-   ```
-   Cole no seu leitor de RSS.
-
-### Mudando a frequência (15 / 30 / 60 min)
-
-Edite a linha do cron em [`.github/workflows/refresh.yml`](.github/workflows/refresh.yml):
-
-```yaml
-    - cron: "*/30 * * * *"   # a cada 30 min (padrao)
-```
-
-- a cada 15 min → `"*/15 * * * *"`
-- a cada 60 min → `"0 * * * *"`
-
-Limites do GitHub Actions: o cron pode atrasar alguns minutos em horários de pico, e workflows agendados só rodam na branch padrão. Como cada post novo gera um commit, o repositório não fica "parado" a ponto de o GitHub desativar o agendamento por inatividade.
-
-> Quer trocar de intervalo **e** economizar leituras? Lembre: com `since_id`, o intervalo não multiplica o consumo — ciclos sem post novo custam zero leituras. 15 min é seguro.
+- Cada fonte devolve no máximo ~5–20 posts recentes; a ferramenta **funde e deduplica por ID** no `data/state.json` (guarda até `MAX_STORED_ITEMS`, padrão 100). Rodar de 15/30 em 30 min acumula a timeline muito além da janela de cada fonte.
+- Ciclo sem post novo não gera commit (modo GitHub).
+- Falha total das fontes → feed continua servindo o último cache (stale), nunca um erro para o leitor de RSS.
 
 ---
+
+## Modo A — GitHub (recomendado)
+
+1. **Secrets/Variables** em *Settings → Secrets and variables → Actions*:
+   - *Variables*: `X_USERNAME` (seu @, sem o `@`) — **único item obrigatório**.
+   - Opcionais: `NITTER_INSTANCES`, `FEED_SOURCES`, `INCLUDE_REPLIES`, `INCLUDE_RETWEETS`.
+   - Só se quiser a fonte oficial paga: *Secrets* `X_BEARER_TOKEN` (ou `X_API_KEY`+`X_API_SECRET`).
+2. **GitHub Pages**: *Settings → Pages → Deploy from a branch → `main` / `/ (root)`*.
+3. **Actions → "Atualizar feed do X" → Run workflow** uma vez.
+4. Feed em: `https://SEU_USUARIO.github.io/SEU_REPO/rss.xml`
+
+Frequência: edite o cron em [`.github/workflows/refresh.yml`](.github/workflows/refresh.yml) — `*/15 * * * *` (15 min), `*/30 * * * *` (padrão), `0 * * * *` (60 min). O GitHub pode atrasar alguns minutos; o agendamento só roda na branch padrão.
 
 ## Modo B — Vercel
 
-1. Em [vercel.com](https://vercel.com), **Add New → Project** e importe este repositório.
-2. Em *Settings → Environment Variables*, cadastre: `X_USERNAME` e `X_BEARER_TOKEN` (ou `X_API_KEY`+`X_API_SECRET`). Opcional: `X_USER_ID`, `CRON_SECRET`, `REFRESH_INTERVAL_MINUTES`.
-3. Deploy. URL do feed:
-   ```
-   https://SEU_PROJETO.vercel.app/rss.xml
-   ```
-4. (Opcional, recomendado) **Persistência real do cache**: o filesystem da Vercel é efêmero, então sem um armazenamento externo o `since_id` vive só na memória da instância (funciona, mas cold starts podem refazer buscas pequenas). Crie um banco **Upstash Redis gratuito**, copie a *REST URL* e o *REST Token* para `UPSTASH_REDIS_REST_URL` / `UPSTASH_REDIS_REST_TOKEN` e pronto — nenhum pacote necessário, a ferramenta fala com o Redis por HTTPS puro.
+1. Importe o repo em [vercel.com](https://vercel.com) → *Add New → Project*.
+2. Environment Variables: `X_USERNAME` (e as opcionais que quiser).
+3. Feed em: `https://SEU_PROJETO.vercel.app/rss.xml`
 
-### E o agendamento na Vercel?
+Notas: o cron do `vercel.json` é **diário** porque o plano Hobby rejeita intervalos menores (mais frequente derruba o deploy). Na prática nem precisa: se um leitor consultar `/rss.xml` com o cache mais velho que `REFRESH_INTERVAL_MINUTES` (padrão 30), a função tenta atualizar antes de responder. Para empurrar a atualização mesmo sem leitores, aponte um agendador externo gratuito (cron-job.org etc.) para `GET /api/refresh` com `Authorization: Bearer <CRON_SECRET>` a cada 15/30 min.
 
-- O [`vercel.json`](vercel.json) já traz um cron **diário** (o máximo que o plano Hobby aceita — expressões mais frequentes *fazem o deploy do Hobby falhar*, por isso não coloquei `*/30` lá).
-- Na prática o Hobby nem precisa de cron frequente: quando um leitor consulta `/rss.xml` e o cache está mais velho que `REFRESH_INTERVAL_MINUTES` (padrão 30), a função atualiza **antes de responder**. Como leitores consultam de tempos em tempos, o feed se mantém fresco sozinho.
-- Para ter a atualização "empurrada" mesmo sem leitores, a cada 15/30 min, aponte um agendador externo gratuito para o endpoint protegido, ex.:
-  - [cron-job.org](https://cron-job.org) (grátis): a cada 30 min, GET `https://SEU_PROJETO.vercel.app/api/refresh` com header `Authorization: Bearer <CRON_SECRET>`;
-  - ou um workflow do GitHub Actions com `curl` no mesmo endpoint (adicione o segredo `CRON_SECRET` e a URL do seu projeto como secret/variable).
-- Se você migrar para o Vercel **Pro**, pode trocar o cron do `vercel.json` para `"*/30 * * * *"` (só lá isso é aceito).
+Persistência real do cache na Vercel pede um armazenamento externo (filesystem é efêmero): crie um Redis **Upstash gratuito** e preencha `UPSTASH_REDIS_REST_URL`/`UPSTASH_REDIS_REST_TOKEN` — a ferramenta fala o REST deles sem nenhum pacote.
 
 ### Diagnóstico
 
-`GET /api/health` mostra (sem expor segredos): config faltando, nº de posts em cache, último sucesso, último erro. É o primeiro lugar a olhar se "o feed parou".
+`GET /api/health` (Vercel) mostra fontes configuradas, última fonte que funcionou, erro de cada fonte, nº de posts em cache e último sucesso — sem expor segredos. No GitHub, o log da Action traz a mesma informação por fonte.
 
 ---
-
-## Credenciais da API do X
-
-No [Developer Portal](https://developer.x.com) / [console.x.com](https://console.x.com), entre no seu App → *Keys and tokens*:
-
-- **Opção A (mais simples):** copie o **Bearer Token** para `X_BEARER_TOKEN`.
-- **Opção B:** copie **API Key** + **API Secret** para `X_API_KEY` / `X_API_SECRET`. A ferramenta troca os dois por um Bearer temporário a cada atualização (é assim que a OAuth2 app-only funciona) — então "só tenho a API key" também serve, desde que venha com o secret.
-
-`X_USER_ID` é o ID numérico da sua conta. Para descobrir (1 leitura, uma vez):
-```bash
-curl -H "Authorization: Bearer SEU_TOKEN" \
-  "https://api.x.com/2/users/by/username/SEU_USUARIO"
-```
-Se não informar, a ferramenta descobre e cacheia sozinha no estado.
 
 ## Variáveis de ambiente
 
 | Variável | Padrão | Descrição |
 |---|---|---|
-| `X_USERNAME` | — | Sua conta (sem `@`). **Obrigatório** (ou `X_USER_ID`). |
-| `X_BEARER_TOKEN` | — | Bearer Token da API. **Obrigatório** (ou o par abaixo). |
-| `X_API_KEY` / `X_API_SECRET` | — | Alternativa ao Bearer. |
-| `X_USER_ID` | — | ID numérico; evita o lookup repetido. |
-| `INCLUDE_REPLIES` | `false` | Incluir respostas na timeline? (padrão: fora — feed limpo) |
+| `X_USERNAME` | — | Sua conta (sem `@`). **Obrigatório.** |
+| `FEED_SOURCES` | `ssr,nitter,guest,syndication` | Ordem das fontes. `official` entra sozinha no fim se houver credencial. |
+| `NITTER_INSTANCES` | lista da wiki | Templates RSS com `{username}`, separados por vírgula. Ex.: `https://instancia/{username}/rss` ou `https://meu-rsshub/twitter/user/{username}`. |
+| `X_GUEST_BEARER` | — | Bearer guest fixo (se a extração automática do web client falhar). |
+| `INCLUDE_REPLIES` | `false` | Incluir respostas na timeline? |
 | `INCLUDE_RETWEETS` | `true` | Incluir RTs? |
-| `INITIAL_MAX_RESULTS` | `20` | Posts buscados na primeira vez (5–100). No plano gratuito, comece em 10. |
-| `REFRESH_INTERVAL_MINUTES` | `30` | Modo Vercel: idade máxima do cache antes de revalidar na API. |
-| `CRON_SECRET` | — | Protege `GET /api/refresh` (agendadores externos). Recomendado na Vercel. |
+| `X_BEARER_TOKEN` / `X_API_KEY`+`X_API_SECRET` | — | Credenciais da fonte oficial (paga). |
+| `X_USER_ID` | — | ID numérico (só interessa à fonte oficial). |
+| `INITIAL_MAX_RESULTS` | `20` | Posts da primeira coleta **oficial** (primeiras coletas das outras fontes já vêm completas conforme a fonte). |
+| `REFRESH_INTERVAL_MINUTES` | `30` | Vercel: idade máxima do cache antes de retentar as fontes. |
+| `CRON_SECRET` | — | Protege `GET /api/refresh`. |
 | `UPSTASH_REDIS_REST_URL` / `_TOKEN` | — | Persistência do cache na Vercel (opcional). |
-
-## Testando
-
-```bash
-npm test          # testes unitários + stub local da API (zero rede real)
-node --test       # idem
-```
-
-Localmente, para uma rodada manual:
-
-```bash
-cp .env.example .env   # preencha suas credenciais
-node scripts/refresh.mjs
-```
-
-Isso atualiza `rss.xml` e `data/state.json` na raiz.
 
 ## O que tem no feed
 
-- Título do item: primeira linha do post (RTs marcados com `RT:`).
-- Corpo em HTML: texto com links reais (t.co expandido), `@menções`/`#hashtags` clicáveis, fotos embutidas, vídeo com link "assistir no X", bloco de citação/resposta, contadores (♥/🔁/💬).
-- `guid` estável (URL do post): leitores nunca duplicam itens ao regenerar.
-- `pubDate` real de cada post.
+Título = primeira linha do post; corpo HTML com links reais expandidos, `@`/`#` clicáveis, fotos embutidas, vídeo com link "assistir no X", bloco de quote/resposta quando a fonte fornece, contadores quando disponíveis. `guid` = URL do post (estável, leitores não duplicam) e `pubDate` real de cada post.
+
+## Testando / rodando local
+
+```bash
+npm test                      # 12 testes: parsers das fontes (fixtures) + cascata + API oficial (stub)
+cp .env.example .env          # X_USERNAME=seu_usuario basta
+node scripts/refresh.mjs      # atualiza rss.xml e data/state.json
+```
 
 ## Problemas comuns
 
-- **Feed vazio na primeira vez** → rode o workflow manualmente (Actions → Run workflow) ou visite `/api/refresh` (Vercel, com segredo). Confira `/api/health` (Vercel) ou os logs da Action.
-- **401** → Bearer Token inválido/revogado: gere outro no Developer Portal. Se usar Key+Secret, confira os dois.
-- **403** → sem créditos/cota no pay-per-use, ou app sem permissão de leitura. Recarregue créditos no console; o feed segue servindo o cache até lá.
-  - Se o detalhe do erro for *"must use keys and tokens from a developer App that is attached to a Project"* (403 `client-not-enrolled`): o token veio de um App antigo/não vinculado a Project no [Developer Console](https://console.x.com) — esses são rejeitados mesmo recém-gerados. Crie um **App novo dentro de um Project** no console, copie o Bearer Token *desse* app (e garanta créditos no projeto) e atualize o secret `X_BEARER_TOKEN`.
-- **404** → `X_USERNAME` errado (sem `@`, sem espaços).
-- **"não atualiza nunca" no GitHub** → o agendamento só roda na branch padrão; confira se a Action está habilitada e os secrets/variables foram cadastrados (Bearer em *Secrets*, não em *Variables*).
-- **Deploy na Vercel falhou falando de cron** → você colocou intervalo menor que 1 dia num plano Hobby. Volte para o cron diário do `vercel.json` e use um agendador externo.
+- **Log diz "todas as fontes falharam"** → o `/api/health` (ou o log da Action) mostra o motivo de cada uma: anti-bot (`403`, página de desafio), layout mudado (SSR sem tweets), DNS, etc. Troque/adicione instâncias em `NITTER_INSTANCES`; o feed segue servindo o cache enquanto isso.
+- **Feed não ganha post novo, mas a Action passa** → alguma fonte respondeu com posts mais antigos que os do cache (janela curta da fonte + intervalo longo). Diminua o intervalo do cron (15 min) — as fontes gratuitas não têm custo por leitura.
+- **Posts aparecendo duplicados no leitor** → não deveria: guid é a URL do post. Se importar o mesmo feed em dois leitores, cada um trata separado.
+- **403 `client-not-enrolled` no log da fonte official** → app preso no plano Free legado (não migrado para pay-per-use). Como a oficial é só a última da cadeia, isso não derruba o feed; para usar a oficial de verdade é preciso migrar o app para o pacote Pay-per-use no console e regenerar o Bearer.
+- **Vercel: deploy falha falando de cron** → expressão mais frequente que 1×/dia no plano Hobby. Volte à diária do `vercel.json` e use agendador externo.
 
 ## Segurança
 
-- Nunca commite `.env` (já está no `.gitignore`). Token só em Secrets (GitHub) / Environment Variables (Vercel).
-- `data/state.json` contém só posts públicos + `since_id` — é para ser commitado mesmo, é ele que persiste o modo GitHub.
-- `/api/health` não expõe nenhum segredo.
+Token nenhum é necessário nas fontes gratuitas. Se cadastrar credenciais oficiais, só em *Secrets* (nunca commitar `.env`). `data/state.json` contém posts já públicos + metadados de fonte/erro — é para ser commitado mesmo no modo GitHub.

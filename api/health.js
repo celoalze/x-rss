@@ -2,6 +2,7 @@
 // Util para conferir "por que meu feed nao atualiza?" sem abrir logs.
 
 import { getConfig, missingConfig } from '../lib/config.mjs';
+import { sourceNames } from '../lib/sources/index.mjs';
 import { createServerStore } from '../lib/store.mjs';
 
 const config = getConfig();
@@ -31,6 +32,9 @@ export default async function handler(req, res) {
         kvConfigured: Boolean(config.kvUrl && config.kvToken),
         cronSecretConfigured: Boolean(config.cronSecret),
         refreshIntervalMinutes: config.refreshIntervalMinutes,
+        sources: sourceNames(config),
+        lastSuccessfulSource: state?.source || null,
+        sourceErrors: state?.sourceErrors || {},
         items: state?.items?.length ?? 0,
         sinceId: state?.sinceId || null,
         lastFetchAt: state?.lastFetchAt || null,

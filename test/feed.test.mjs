@@ -188,6 +188,7 @@ test('refreshFeed: 1a vez busca o lote inicial; depois so o que e novo (since_id
     X_USER_ID: '', // forca o lookup username -> ID para testar o cache dele
     X_API_BASE_URL: base,
     INITIAL_MAX_RESULTS: '20',
+    FEED_SOURCES: 'official', // este teste exercita so a fonte oficial (stub HTTP)
   });
   const store = new MemoryStore();
 
@@ -230,7 +231,7 @@ test('refreshFeed: erro da API (429) preserva o cache antigo', async (t) => {
   const { server, base } = await startStubXApi(posts);
   t.after(() => server.close());
 
-  const config = getConfig({ ...baseEnv, X_API_BASE_URL: base });
+  const config = getConfig({ ...baseEnv, X_API_BASE_URL: base, FEED_SOURCES: 'official' });
   const store = new MemoryStore();
 
   const ok = await refreshFeed({ config, store, force: true });

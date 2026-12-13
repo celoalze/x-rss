@@ -46,6 +46,8 @@ export default async function handler(req, res) {
         lastFetchAt: result.state?.lastFetchAt || null,
         lastSuccessAt: result.state?.lastSuccessAt || null,
         lastError: result.state?.lastError || (result.error ? result.error.message : null),
+        source: result.source || result.state?.source || null,
+        sourceErrors: result.sourceErrors || result.state?.sourceErrors || {},
         stale: result.reason === 'error' && hasCache,
       },
       null,

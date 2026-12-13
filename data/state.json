@@ -1,11 +1,197 @@
 {
   "version": 1,
-  "username": null,
+  "username": "CeloAlze",
   "userId": null,
-  "author": null,
-  "sinceId": null,
-  "items": [],
-  "lastFetchAt": null,
-  "lastSuccessAt": null,
-  "lastError": null
+  "author": {
+    "name": "Celo Alze",
+    "username": "CeloAlze",
+    "description": null,
+    "avatarUrl": null
+  },
+  "sinceId": "2131948477873635357",
+  "items": [
+    {
+      "id": "2131948477873635357",
+      "text": "Roblox is testing an early preview of Roblox Reality, an AI technology that adds visual details and more realism to games. Access is limited to some Plus subscribers. The demo lasts 15 minutes, and the timer continues even when the effect is off. https://t.co/jQnnU54N2j",
+      "createdAt": "2026-12-13T03:05:01.000Z",
+      "lang": "en",
+      "authorUsername": "CeloAlze",
+      "authorName": "Celo Alze",
+      "media": [
+        {
+          "type": "video",
+          "url": null,
+          "previewUrl": "https://pbs.twimg.com/ext_tw_video_thumb/2131948460542763008/pu/img/LgBsyXsMI8520Z1D.jpg",
+          "alt": null,
+          "width": 978,
+          "height": 720
+        }
+      ],
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0
+      },
+      "urls": [],
+      "hashtags": [],
+      "mediaShortUrls": [
+        "https://t.co/jQnnU54N2j"
+      ],
+      "inReplyToId": null,
+      "retweetOf": null,
+      "quoted": null,
+      "repliedTo": null
+    },
+    {
+      "id": "2131888588442800336",
+      "text": "Roblox added Atmosphere.StartDistance so fog can begin a set distance from the camera. Nearby scenery stays clear while distant areas haze. Default is 0, so existing games stay the same until you set it in Lighting properties. https://t.co/lyswOv4OTl",
+      "createdAt": "2026-12-12T23:07:02.000Z",
+      "lang": "en",
+      "authorUsername": "CeloAlze",
+      "authorName": "Celo Alze",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HZX9X9HXwAAEpf9.jpg",
+          "previewUrl": "https://pbs.twimg.com/media/HZX9X9HXwAAEpf9.jpg",
+          "alt": null,
+          "width": 690,
+          "height": 477
+        }
+      ],
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0
+      },
+      "urls": [],
+      "hashtags": [],
+      "mediaShortUrls": [
+        "https://t.co/lyswOv4OTl"
+      ],
+      "inReplyToId": null,
+      "retweetOf": null,
+      "quoted": null,
+      "repliedTo": null
+    },
+    {
+      "id": "2131828225181392968",
+      "text": "Roblox is restricting games allowing free-form user creation to 16+. Covers PromptCreatePlatformContentAsync. Creators must disclose Free-Form User Creation in maturity guidelines or remove it. Stronger moderation options under review for early next year. https://t.co/wKH7jxgi8m",
+      "createdAt": "2026-12-12T19:07:10.000Z",
+      "lang": "en",
+      "authorUsername": "CeloAlze",
+      "authorName": "Celo Alze",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HZXGeU8WQAATjMy.jpg",
+          "previewUrl": "https://pbs.twimg.com/media/HZXGeU8WQAATjMy.jpg",
+          "alt": null,
+          "width": 1179,
+          "height": 607
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HZXGeVCXQAIpLGd.jpg",
+          "previewUrl": "https://pbs.twimg.com/media/HZXGeVCXQAIpLGd.jpg",
+          "alt": null,
+          "width": 1179,
+          "height": 607
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HZXGeWIWYAAz48-.jpg",
+          "previewUrl": "https://pbs.twimg.com/media/HZXGeWIWYAAz48-.jpg",
+          "alt": null,
+          "width": 1179,
+          "height": 1073
+        }
+      ],
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0
+      },
+      "urls": [],
+      "hashtags": [],
+      "mediaShortUrls": [
+        "https://t.co/wKH7jxgi8m",
+        "https://t.co/wKH7jxgi8m",
+        "https://t.co/wKH7jxgi8m"
+      ],
+      "inReplyToId": null,
+      "retweetOf": null,
+      "quoted": null,
+      "repliedTo": null
+    },
+    {
+      "id": "2131782743646158855",
+      "text": "Roblox has added object interaction abilities to the Character Controller Library in Studio Beta. Avatars can now pick up, throw, place, and use objects as default features for creators. https://t.co/f5uDHf5fSV",
+      "createdAt": "2026-12-12T16:06:27.000Z",
+      "lang": "en",
+      "authorUsername": "CeloAlze",
+      "authorName": "Celo Alze",
+      "media": [
+        {
+          "type": "video",
+          "url": null,
+          "previewUrl": "https://pbs.twimg.com/ext_tw_video_thumb/2131782736981508096/pu/img/1a77TsNBcmOkihE9.jpg",
+          "alt": null,
+          "width": 960,
+          "height": 464
+        }
+      ],
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0
+      },
+      "urls": [],
+      "hashtags": [],
+      "mediaShortUrls": [
+        "https://t.co/f5uDHf5fSV"
+      ],
+      "inReplyToId": null,
+      "retweetOf": null,
+      "quoted": null,
+      "repliedTo": null
+    },
+    {
+      "id": "2131738444820893834",
+      "text": "New Avians added to the Furry Avatar Creator on Roblox. The tool now includes more bird-inspired options for detailed avian avatar designs, expanding customization for creators and players. https://t.co/Q6sP3MEkUn",
+      "createdAt": "2026-12-12T13:10:25.000Z",
+      "lang": "en",
+      "authorUsername": "CeloAlze",
+      "authorName": "Celo Alze",
+      "media": [
+        {
+          "type": "video",
+          "url": null,
+          "previewUrl": "https://pbs.twimg.com/ext_tw_video_thumb/2131738433957617664/pu/img/9Gwv3exzVB-FCgYB.jpg",
+          "alt": null,
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0
+      },
+      "urls": [],
+      "hashtags": [],
+      "mediaShortUrls": [
+        "https://t.co/Q6sP3MEkUn"
+      ],
+      "inReplyToId": null,
+      "retweetOf": null,
+      "quoted": null,
+      "repliedTo": null
+    }
+  ],
+  "lastFetchAt": "2026-12-13T03:38:33.577Z",
+  "lastSuccessAt": "2026-12-13T03:38:33.577Z",
+  "lastError": null,
+  "source": "ssr",
+  "sourceErrors": {}
 }

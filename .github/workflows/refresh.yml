@@ -29,14 +29,18 @@ jobs:
       - name: Buscar posts novos e gerar rss.xml
         run: node scripts/refresh.mjs
         env:
-          # Token/segredos: Settings > Secrets and variables > Actions > Secrets
+          # Opcional (fonte oficial paga, ultimo recurso na cadeia):
+          # Settings > Secrets and variables > Actions > Secrets
           X_BEARER_TOKEN: ${{ secrets.X_BEARER_TOKEN }}
           X_API_KEY: ${{ secrets.X_API_KEY }}
           X_API_SECRET: ${{ secrets.X_API_SECRET }}
+          X_GUEST_BEARER: ${{ secrets.X_GUEST_BEARER }}
           CRON_SECRET: ${{ secrets.CRON_SECRET }}
           # Config nao-sensivel: pode ficar em Variables (ou tambem em Secrets)
           X_USERNAME: ${{ vars.X_USERNAME || secrets.X_USERNAME }}
           X_USER_ID: ${{ vars.X_USER_ID || secrets.X_USER_ID }}
+          FEED_SOURCES: ${{ vars.FEED_SOURCES }}
+          NITTER_INSTANCES: ${{ vars.NITTER_INSTANCES }}
           INCLUDE_REPLIES: ${{ vars.INCLUDE_REPLIES }}
           INCLUDE_RETWEETS: ${{ vars.INCLUDE_RETWEETS }}
           INITIAL_MAX_RESULTS: ${{ vars.INITIAL_MAX_RESULTS }}

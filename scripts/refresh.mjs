@@ -37,6 +37,9 @@ const { state } = result;
 
 if (result.reason === 'error') {
   console.error(`[x-rss] falha ao atualizar: ${result.error.message}`);
+  for (const [name, msg] of Object.entries(result.sourceErrors || {})) {
+    console.error(`[x-rss]   fonte ${name}: ${msg}`);
+  }
   if (state.items.length > 0) {
     // Feed antigo continua valido: so avisa, nao quebra o agendamento
     console.warn(
@@ -69,6 +72,9 @@ if (current !== xml) {
   console.log('[x-rss] sem posts novos — rss.xml inalterado');
 }
 
+for (const [name, msg] of Object.entries(result.sourceErrors || {})) {
+  console.log(`[x-rss] fonte ${name} indisponivel: ${msg}`);
+}
 console.log(
-  `[x-rss] ok: refreshed=${result.refreshed} reason=${result.reason} since_id=${state.sinceId || '-'} total=${state.items.length}`,
+  `[x-rss] ok: refreshed=${result.refreshed} reason=${result.reason} source=${result.source || state.source || '-'} since_id=${state.sinceId || '-'} total=${state.items.length}`,
 );
