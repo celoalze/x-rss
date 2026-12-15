@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "username": "CeloAlze",
+  "username": "celoalze",
   "userId": null,
   "author": {
     "name": "Celo Alze",
@@ -605,6 +605,69 @@
       "repliedTo": null
     },
     {
+      "id": "823473500932590515",
+      "syntheticId": true,
+      "text": "Top Roblox games launched second-wave Christmas events Dec 12. Steal a Brainrot, Grow a Garden, Dead Rails, Murderers VS Sheriffs and Fish It added holiday content and rewards.",
+      "createdAt": "2026-12-15T22:55:32.828Z",
+      "lang": null,
+      "authorUsername": "celoalze",
+      "authorName": null,
+      "media": [],
+      "metrics": null,
+      "urls": [],
+      "hashtags": [],
+      "mediaShortUrls": [],
+      "inReplyToId": null,
+      "retweetOf": null,
+      "quoted": null,
+      "repliedTo": null
+    },
+    {
+      "id": "809039809180734572",
+      "syntheticId": true,
+      "text": "Three new winter-themed gift card items just went Limited: Winter Essentials, Blue Back-Strapped Snowboard, and Crown of Winter’s Frost. Each includes snow or frost particles.",
+      "createdAt": "2026-12-15T22:55:32.828Z",
+      "lang": null,
+      "authorUsername": "celoalze",
+      "authorName": null,
+      "media": [
+        {
+          "type": "photo",
+          "url": null,
+          "previewUrl": "https://pbs.twimg.com/ext_tw_video_thumb/2132945828717150208/pu/img/TRkBFwmacIvQs80M?format=jpg&name=medium",
+          "alt": null,
+          "width": null,
+          "height": null
+        }
+      ],
+      "metrics": null,
+      "urls": [],
+      "hashtags": [],
+      "mediaShortUrls": [],
+      "inReplyToId": null,
+      "retweetOf": null,
+      "quoted": null,
+      "repliedTo": null
+    },
+    {
+      "id": "648004638175621267",
+      "syntheticId": true,
+      "text": "Roblox partners with Codashop so players in Southeast Asia can buy Robux directly using local payment methods. Available in 8 markets. Limited 5% discount in Indonesia, Malaysia, Philippines, Singapore and Thailand.",
+      "createdAt": "2026-12-15T22:55:32.828Z",
+      "lang": null,
+      "authorUsername": "celoalze",
+      "authorName": null,
+      "media": [],
+      "metrics": null,
+      "urls": [],
+      "hashtags": [],
+      "mediaShortUrls": [],
+      "inReplyToId": null,
+      "retweetOf": null,
+      "quoted": null,
+      "repliedTo": null
+    },
+    {
       "id": "296637433356596251",
       "syntheticId": true,
       "text": "Roblox is introducing pre-roll video ads that play while games load. Players can skip after 5 seconds. Roblox Plus subscribers skip them entirely.",
@@ -657,11 +720,67 @@
       "retweetOf": null,
       "quoted": null,
       "repliedTo": null
+    },
+    {
+      "id": "123171756001323109",
+      "syntheticId": true,
+      "text": "Giftsplosion returns December 17. Roblox's annual holiday event is back with festive gifts and seasonal surprises across the platform.",
+      "createdAt": "2026-12-15T22:55:32.828Z",
+      "lang": null,
+      "authorUsername": "celoalze",
+      "authorName": null,
+      "media": [
+        {
+          "type": "photo",
+          "url": null,
+          "previewUrl": "https://pbs.twimg.com/ext_tw_video_thumb/2132900204303044608/pu/img/XER1K2mNTHCfp-Ac?format=jpg&name=medium",
+          "alt": null,
+          "width": null,
+          "height": null
+        }
+      ],
+      "metrics": null,
+      "urls": [],
+      "hashtags": [],
+      "mediaShortUrls": [],
+      "inReplyToId": null,
+      "retweetOf": null,
+      "quoted": null,
+      "repliedTo": null
+    },
+    {
+      "id": "47882538164180431",
+      "syntheticId": true,
+      "text": "Family Zone and Save the Krusty Krab launched a collaboration. Complete missions in sequence across both experiences to claim the free UGC item Hash-Slinging Back Slasher.",
+      "createdAt": "2026-12-15T22:55:32.828Z",
+      "lang": null,
+      "authorUsername": "celoalze",
+      "authorName": null,
+      "media": [],
+      "metrics": null,
+      "urls": [],
+      "hashtags": [],
+      "mediaShortUrls": [],
+      "inReplyToId": null,
+      "retweetOf": null,
+      "quoted": null,
+      "repliedTo": null
     }
   ],
-  "lastFetchAt": "2026-12-15T02:59:30.945Z",
-  "lastSuccessAt": "2026-12-15T02:59:30.945Z",
+  "lastFetchAt": "2026-12-15T22:55:32.828Z",
+  "lastSuccessAt": "2026-12-15T22:55:32.828Z",
   "lastError": null,
-  "source": "ssr",
-  "sourceErrors": {}
+  "source": "jina",
+  "sourceErrors": {
+    "ssr": "SSR x.com/celoalze: HTTP 403 (bloqueio/bot-wall)",
+    "rss:nitter.poast.org": "fetch failed",
+    "rss:nitter.privacyredirect.com": "RSS https://nitter.privacyredirect.com/celoalze/rss: HTTP 403",
+    "rss:nitter.tiekoetter.com": "RSS https://nitter.tiekoetter.com/celoalze/rss: nao retornou RSS (anti-bot/bloqueio?)",
+    "rss:nuku.trabun.org": "RSS https://nuku.trabun.org/celoalze/rss: HTTP 403",
+    "rss:nitter.catsarch.com": "RSS https://nitter.catsarch.com/celoalze/rss: HTTP 429",
+    "rss:nitter.kareem.one": "fetch failed",
+    "rss:xcancel.com": "RSS https://xcancel.com/celoalze/rss: HTTP 451",
+    "guest": "Guest: nao consegui extrair o bearer do web client (defina X_GUEST_BEARER)",
+    "syndication": "Syndication: resposta vazia"
+  }
 }
