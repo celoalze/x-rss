@@ -152,6 +152,36 @@ Brazil
   assert.equal(parseJinaProfile(md, 'CeloAlze')[0].id, items[0].id);
 });
 
+test('Jina variante suja: links [](status/ID) viram ID real e texto limpo', () => {
+  const md = `## Celo Alze's posts
+
+*   [](https://x.com/CeloAlze/status/2132372558393581702) [](https://x.com/CeloAlze/status/2132372558393581702) Roblox is introducing pre-roll ads before games load. [Video 9](blob:https://x.com/xyz)![Image 5: Video thumbnail](https://pbs.twimg.com/ext_tw_video_thumb/1/pu/img/t.jpg)
+`;
+  const items = parseJinaProfile(md, 'CeloAlze');
+  assert.equal(items.length, 1);
+  assert.equal(items[0].id, '2132372558393581702');
+  assert.equal(items[0].syntheticId, false);
+  assert.equal(items[0].text, 'Roblox is introducing pre-roll ads before games load.');
+
+  // E o merge repara um item sintetico ja gravado com esse formato sujo
+  const junk = slim({
+    id: '1132242011723903793',
+    syntheticId: true,
+    text: '[](https://x.com/CeloAlze/status/2132372558393581702) Celo Alze@CeloAlze 56m Roblox is introducing pre-roll ads before games load.',
+    createdAt: '2026-12-14T08:06:58.000Z',
+  });
+  const real = slim({
+    id: '2132372558393581702',
+    text: 'Roblox is introducing pre-roll ads before games load. https://t.co/xyz',
+    createdAt: '2026-12-14T00:00:00.000Z',
+    metrics: { likes: 5, retweets: 1, replies: 0 },
+  });
+  const merged = mergeItems([junk], [real], 100);
+  assert.equal(merged.length, 1);
+  assert.equal(merged[0].id, '2132372558393581702');
+  assert.equal(merged[0].text, 'Roblox is introducing pre-roll ads before games load. https://t.co/xyz');
+});
+
 test('mergeItems preserva createdAt existente quando a fonte nao traz data', () => {
   const merged = mergeItems(
     [slim({ id: '7', createdAt: '2026-01-01T00:00:00.000Z' })],

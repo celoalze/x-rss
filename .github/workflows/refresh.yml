@@ -1,12 +1,13 @@
 name: Atualizar feed do X
 
-# Agenda padrao: a cada 30 minutos.
-# Para mudar: 15 min -> "*/15 * * * *" | 60 min -> "0 * * * *"
-# (cron do GitHub Actions pode atrasar alguns minutos em horario de pico;
-# workflows agendados so rodam na branch padrao do repositorio)
+# Agenda padrao: a cada 30 minutos (nos minutos :07/:37, fora do pico de
+# comeco de hora). Para mudar: 15 min -> "7,22,37,52 * * * *" | 60 min -> "7 * * * *"
+# ATENCAO: o agendador do GitHub esta degradado na plataforma (ver README) —
+# a maioria dos slots e descartada/atrasada por horas. Para confiabilidade,
+# dispare este workflow externamente (workflow_dispatch) a cada 30 min.
 on:
   schedule:
-    - cron: "*/30 * * * *"
+    - cron: "7,37 * * * *"
   workflow_dispatch:
 
 permissions:

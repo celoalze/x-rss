@@ -60,7 +60,14 @@ Deliberately minimal: **title + link + description only**. The description is th
 3. **Actions → "Atualizar feed do X" → Run workflow** once.
 4. Feed URL: `https://YOUR_USER.github.io/YOUR_REPO/rss.xml`
 
-Frequency: edit the cron line in [`.github/workflows/refresh.yml`](.github/workflows/refresh.yml) — `*/15 * * * *` (15 min), `*/30 * * * *` (default), `0 * * * *` (60 min). GitHub may delay runs by a few minutes; scheduled workflows only run on the default branch.
+Frequency: edit the cron line in [`.github/workflows/refresh.yml`](.github/workflows/refresh.yml) — `7,22,37,52 * * * *` (15 min), `7,37 * * * *` (default, 30 min), `7 * * * *` (60 min). Scheduled workflows only run on the default branch.
+
+> ⚠️ **GitHub's scheduler is currently unreliable (platform-wide).** Since late Aug 2026, `schedule` events are massively delayed or silently dropped — independent measurements of hundreds of public workflows show ~2 runs/day regardless of the cron expression (ours: 2 runs in 28h with a `*/30` cron, while manual dispatches start in seconds). The workflow itself is fine; the trigger is the problem. For dependable 15/30-min updates, trigger it externally:
+>
+> 1. At [cron-job.org](https://cron-job.org) (free), create a job every 30 min: `POST https://api.github.com/repos/YOUR_USER/YOUR_REPO/actions/workflows/refresh.yml/dispatches` with headers `Authorization: Bearer <token>`, `Accept: application/vnd.github+json`, `Content-Type: application/json` and body `{"ref":"main"}`.
+> 2. The token: GitHub → Settings → Developer settings → Fine-grained tokens, scoped to **this repository only** with **Actions: Read and write**, short expiry. It stays stored at cron-job.org — treat it as a credential (revoke/rotate in GitHub if needed).
+>
+> Alternative with the same effect: deploy to Vercel (Mode B) and point the external cron at `GET /api/refresh` with the scoped `CRON_SECRET` instead — plus reader-triggered refresh comes for free there.
 
 ## Mode B — Vercel
 

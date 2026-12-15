@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "username": "celoalze",
+  "username": "CeloAlze",
   "userId": null,
   "author": {
     "name": "Celo Alze",
@@ -8,8 +8,343 @@
     "description": null,
     "avatarUrl": null
   },
-  "sinceId": "2131948477873635357",
+  "sinceId": "2132665551184896420",
   "items": [
+    {
+      "id": "2132665551184896420",
+      "text": "Roblox clarified the pre-roll ad rollout starting December 15 is a limited mobile test for a small percentage of users in free-to-play games. Most experiences need no immediate changes. Creators earn 70% revenue share, and Plus subscribers and paid games are exempt. https://t.co/MlFlVBCFFK",
+      "createdAt": "2026-12-15T02:34:25.000Z",
+      "lang": "en",
+      "authorUsername": "CeloAlze",
+      "authorName": "Celo Alze",
+      "media": [
+        {
+          "type": "video",
+          "url": null,
+          "previewUrl": "https://pbs.twimg.com/ext_tw_video_thumb/2132665531354271744/pu/img/bwRV3GkRR34Yki5n.jpg",
+          "alt": null,
+          "width": 754,
+          "height": 1634
+        }
+      ],
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0
+      },
+      "urls": [],
+      "hashtags": [],
+      "mediaShortUrls": [
+        "https://t.co/MlFlVBCFFK"
+      ],
+      "inReplyToId": null,
+      "retweetOf": null,
+      "quoted": null,
+      "repliedTo": null
+    },
+    {
+      "id": "2132643597077950503",
+      "text": "Roblox Creators released a new Made on Roblox episode. John Welch, CEO of Making Fun, discusses how modern studios should approach Roblox by thinking nimbly, scoping in layers, and getting players into the fun quickly. https://t.co/tOFQPssQxf",
+      "createdAt": "2026-12-15T01:07:10.000Z",
+      "lang": "en",
+      "authorUsername": "CeloAlze",
+      "authorName": "Celo Alze",
+      "media": [
+        {
+          "type": "video",
+          "url": null,
+          "previewUrl": "https://pbs.twimg.com/ext_tw_video_thumb/2132643580325879808/pu/img/wFoJo7FlY39MKmY6.jpg",
+          "alt": null,
+          "width": 720,
+          "height": 720
+        }
+      ],
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0
+      },
+      "urls": [],
+      "hashtags": [],
+      "mediaShortUrls": [
+        "https://t.co/tOFQPssQxf"
+      ],
+      "inReplyToId": null,
+      "retweetOf": null,
+      "quoted": null,
+      "repliedTo": null
+    },
+    {
+      "id": "2132628700852035972",
+      "text": "Roblox Plus users who disabled trading cannot re-enable it after the subscription expires. This blocks the 2 free monthly trades. Roblox is investigating the bug. https://t.co/Ifb6cFPLBw",
+      "createdAt": "2026-12-15T00:07:59.000Z",
+      "lang": "en",
+      "authorUsername": "CeloAlze",
+      "authorName": "Celo Alze",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HZiegKgXEAAp0o_.jpg",
+          "previewUrl": "https://pbs.twimg.com/media/HZiegKgXEAAp0o_.jpg",
+          "alt": null,
+          "width": 1091,
+          "height": 993
+        }
+      ],
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0
+      },
+      "urls": [],
+      "hashtags": [],
+      "mediaShortUrls": [
+        "https://t.co/Ifb6cFPLBw"
+      ],
+      "inReplyToId": null,
+      "retweetOf": null,
+      "quoted": null,
+      "repliedTo": null
+    },
+    {
+      "id": "2132582930354507970",
+      "text": "Roblox's monthly roundup spotlights new games including an official Adventure Time RPG set in the Land of Ooo and Cat Battles, a physics-driven brawler. Applications open for the second Incubator cohort and Jumpstart. https://t.co/kuOLWFxbQD",
+      "createdAt": "2026-12-14T21:06:06.000Z",
+      "lang": "en",
+      "authorUsername": "CeloAlze",
+      "authorName": "Celo Alze",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HZh039_WcAAEIyS.jpg",
+          "previewUrl": "https://pbs.twimg.com/media/HZh039_WcAAEIyS.jpg",
+          "alt": null,
+          "width": 1200,
+          "height": 630
+        }
+      ],
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0
+      },
+      "urls": [],
+      "hashtags": [],
+      "mediaShortUrls": [
+        "https://t.co/kuOLWFxbQD"
+      ],
+      "inReplyToId": null,
+      "retweetOf": null,
+      "quoted": null,
+      "repliedTo": null
+    },
+    {
+      "id": "2132568000502874189",
+      "text": "Jailbreak, the classic Roblox game, is preparing a winter update that includes a brand-new robbery after three years without one. The creators shared a teaser saying Winter is coming, and the community is excited for the new content and potential player return. https://t.co/ra1ltePnNf",
+      "createdAt": "2026-12-14T20:06:47.000Z",
+      "lang": "en",
+      "authorUsername": "CeloAlze",
+      "authorName": "Celo Alze",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HZhnS7gW0AA8gcH.jpg",
+          "previewUrl": "https://pbs.twimg.com/media/HZhnS7gW0AA8gcH.jpg",
+          "alt": null,
+          "width": 1200,
+          "height": 607
+        }
+      ],
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 1
+      },
+      "urls": [],
+      "hashtags": [],
+      "mediaShortUrls": [
+        "https://t.co/ra1ltePnNf"
+      ],
+      "inReplyToId": null,
+      "retweetOf": null,
+      "quoted": null,
+      "repliedTo": null
+    },
+    {
+      "id": "2132372558393581702",
+      "syntheticId": false,
+      "text": "Roblox Wallet is rolling out to eligible US creators aged 18+. New earnings from games and Marketplace items pay automatically in USD every business day. Invitation-only opt-in; DevEx remains available through mid-2027. Requires 30,000 earned Robux. View media 1 181",
+      "createdAt": "2026-12-14T08:06:58.446Z",
+      "lang": null,
+      "authorUsername": "celoalze",
+      "authorName": null,
+      "media": [
+        {
+          "type": "photo",
+          "url": null,
+          "previewUrl": "https://pbs.twimg.com/profile_images/2072062000696328192/if80VG5U_normal.jpg",
+          "alt": null,
+          "width": null,
+          "height": null
+        },
+        {
+          "type": "photo",
+          "url": null,
+          "previewUrl": "https://pbs.twimg.com/media/HZe1issWQAArgpy?format=jpg&name=large",
+          "alt": null,
+          "width": null,
+          "height": null
+        }
+      ],
+      "metrics": null,
+      "urls": [],
+      "hashtags": [],
+      "mediaShortUrls": [],
+      "inReplyToId": null,
+      "retweetOf": null,
+      "quoted": null,
+      "repliedTo": null
+    },
+    {
+      "id": "2132356735092367533",
+      "syntheticId": false,
+      "text": "Users who disabled trading while subscribed to Roblox Plus cannot re-enable it after the subscription expires. This blocks their 2 free monthly trades. Confirmed reports on the Developer Forum. View media 173",
+      "createdAt": "2026-12-14T08:06:58.446Z",
+      "lang": null,
+      "authorUsername": "celoalze",
+      "authorName": null,
+      "media": [
+        {
+          "type": "photo",
+          "url": null,
+          "previewUrl": "https://pbs.twimg.com/profile_images/2072062000696328192/if80VG5U_normal.jpg",
+          "alt": null,
+          "width": null,
+          "height": null
+        },
+        {
+          "type": "photo",
+          "url": null,
+          "previewUrl": "https://pbs.twimg.com/media/HZenJqTWYAAlQoL?format=jpg&name=large",
+          "alt": null,
+          "width": null,
+          "height": null
+        }
+      ],
+      "metrics": null,
+      "urls": [],
+      "hashtags": [],
+      "mediaShortUrls": [],
+      "inReplyToId": null,
+      "retweetOf": null,
+      "quoted": null,
+      "repliedTo": null
+    },
+    {
+      "id": "2132326246126170113",
+      "syntheticId": false,
+      "text": "Roblox released High-Fidelity Motion into Studio Beta. The opt-in system for Character Controller Library uses Motion Matching and Root Motion with 150+ new clips for realistic walks, runs, strafes, and crouches. Existing games stay the same. Video 2 00:00 204",
+      "createdAt": "2026-12-14T08:06:58.446Z",
+      "lang": null,
+      "authorUsername": "celoalze",
+      "authorName": null,
+      "media": [
+        {
+          "type": "photo",
+          "url": null,
+          "previewUrl": "https://pbs.twimg.com/profile_images/2072062000696328192/if80VG5U_normal.jpg",
+          "alt": null,
+          "width": null,
+          "height": null
+        },
+        {
+          "type": "photo",
+          "url": null,
+          "previewUrl": "https://pbs.twimg.com/ext_tw_video_thumb/2132326240245669888/pu/img/4MfE5uyPdo-nZQ-F?format=jpg&name=medium",
+          "alt": null,
+          "width": null,
+          "height": null
+        }
+      ],
+      "metrics": null,
+      "urls": [],
+      "hashtags": [],
+      "mediaShortUrls": [],
+      "inReplyToId": null,
+      "retweetOf": null,
+      "quoted": null,
+      "repliedTo": null
+    },
+    {
+      "id": "2132311104789311529",
+      "syntheticId": false,
+      "text": "Starting today, Roblox creators can opt places into a beta so players join friends directly in reserved servers. These joins count as intentional co-play and may skip the lobby flow. View media 186",
+      "createdAt": "2026-12-14T08:06:58.446Z",
+      "lang": null,
+      "authorUsername": "celoalze",
+      "authorName": null,
+      "media": [
+        {
+          "type": "photo",
+          "url": null,
+          "previewUrl": "https://pbs.twimg.com/profile_images/2072062000696328192/if80VG5U_normal.jpg",
+          "alt": null,
+          "width": null,
+          "height": null
+        },
+        {
+          "type": "photo",
+          "url": null,
+          "previewUrl": "https://pbs.twimg.com/media/HZd9ponXAAAixpc?format=jpg&name=large",
+          "alt": null,
+          "width": null,
+          "height": null
+        }
+      ],
+      "metrics": null,
+      "urls": [],
+      "hashtags": [],
+      "mediaShortUrls": [],
+      "inReplyToId": null,
+      "retweetOf": null,
+      "quoted": null,
+      "repliedTo": null
+    },
+    {
+      "id": "2132251354571641181",
+      "syntheticId": false,
+      "text": "Roblox experiences are launching holiday updates this weekend. Fischmas in Fisch, Winter Update in Dress to Impress, Glitterfrost in Royale High, Christmas Part 2 in Grow a Garden, and more started December 12. No official platform-wide Christmas event announced yet. View media 248",
+      "createdAt": "2026-12-14T08:06:58.446Z",
+      "lang": null,
+      "authorUsername": "celoalze",
+      "authorName": null,
+      "media": [
+        {
+          "type": "photo",
+          "url": null,
+          "previewUrl": "https://pbs.twimg.com/profile_images/2072062000696328192/if80VG5U_normal.jpg",
+          "alt": null,
+          "width": null,
+          "height": null
+        },
+        {
+          "type": "photo",
+          "url": null,
+          "previewUrl": "https://pbs.twimg.com/media/HZdHTsgWwAAGyca?format=jpg&name=large",
+          "alt": null,
+          "width": null,
+          "height": null
+        }
+      ],
+      "metrics": null,
+      "urls": [],
+      "hashtags": [],
+      "mediaShortUrls": [],
+      "inReplyToId": null,
+      "retweetOf": null,
+      "quoted": null,
+      "repliedTo": null
+    },
     {
       "id": "2131948477873635357",
       "text": "Roblox is testing an early preview of Roblox Reality, an AI technology that adds visual details and more realism to games. Access is limited to some Plus subscribers. The demo lasts 15 minutes, and the timer continues even when the effect is off. https://t.co/jQnnU54N2j",
@@ -216,76 +551,6 @@
       "repliedTo": null
     },
     {
-      "id": "1132242011723903793",
-      "syntheticId": true,
-      "text": "[](https://x.com/CeloAlze/status/2132372558393581702) [](https://x.com/CeloAlze) [Celo Alze](https://x.com/CeloAlze)[@CeloAlze](https://x.com/CeloAlze) [56m](https://x.com/CeloAlze/status/2132372558393581702) Roblox Wallet is rolling out to eligible US creators aged 18+. New earnings from games and Marketplace items pay automatically in USD every business day. Invitation-only opt-in; DevEx remains available through mid-2027. Requires 30,000 earned Robux. [View media](https://x.com/CeloAlze/status/2132372558393581702/photo/1) 1 181",
-      "createdAt": "2026-12-14T08:06:58.446Z",
-      "lang": null,
-      "authorUsername": "celoalze",
-      "authorName": null,
-      "media": [
-        {
-          "type": "photo",
-          "url": null,
-          "previewUrl": "https://pbs.twimg.com/profile_images/2072062000696328192/if80VG5U_normal.jpg",
-          "alt": null,
-          "width": null,
-          "height": null
-        },
-        {
-          "type": "photo",
-          "url": null,
-          "previewUrl": "https://pbs.twimg.com/media/HZe1issWQAArgpy?format=jpg&name=large",
-          "alt": null,
-          "width": null,
-          "height": null
-        }
-      ],
-      "metrics": null,
-      "urls": [],
-      "hashtags": [],
-      "mediaShortUrls": [],
-      "inReplyToId": null,
-      "retweetOf": null,
-      "quoted": null,
-      "repliedTo": null
-    },
-    {
-      "id": "1098728519623989118",
-      "syntheticId": true,
-      "text": "[](https://x.com/CeloAlze/status/2132311104789311529) [](https://x.com/CeloAlze) [Celo Alze](https://x.com/CeloAlze)[@CeloAlze](https://x.com/CeloAlze) [5h](https://x.com/CeloAlze/status/2132311104789311529) Starting today, Roblox creators can opt places into a beta so players join friends directly in reserved servers. These joins count as intentional co-play and may skip the lobby flow. [View media](https://x.com/CeloAlze/status/2132311104789311529/photo/1) 186",
-      "createdAt": "2026-12-14T08:06:58.446Z",
-      "lang": null,
-      "authorUsername": "celoalze",
-      "authorName": null,
-      "media": [
-        {
-          "type": "photo",
-          "url": null,
-          "previewUrl": "https://pbs.twimg.com/profile_images/2072062000696328192/if80VG5U_normal.jpg",
-          "alt": null,
-          "width": null,
-          "height": null
-        },
-        {
-          "type": "photo",
-          "url": null,
-          "previewUrl": "https://pbs.twimg.com/media/HZd9ponXAAAixpc?format=jpg&name=large",
-          "alt": null,
-          "width": null,
-          "height": null
-        }
-      ],
-      "metrics": null,
-      "urls": [],
-      "hashtags": [],
-      "mediaShortUrls": [],
-      "inReplyToId": null,
-      "retweetOf": null,
-      "quoted": null,
-      "repliedTo": null
-    },
-    {
       "id": "1033310449975543028",
       "syntheticId": true,
       "text": "Roblox is introducing pre-roll ads before games load. Players can skip after 5 seconds. Roblox Plus subscribers avoid them completely.",
@@ -325,111 +590,6 @@
           "type": "photo",
           "url": null,
           "previewUrl": "https://pbs.twimg.com/ext_tw_video_thumb/2132009531337052160/pu/img/AlKa1kka9-aBuHza?format=jpg&name=medium",
-          "alt": null,
-          "width": null,
-          "height": null
-        }
-      ],
-      "metrics": null,
-      "urls": [],
-      "hashtags": [],
-      "mediaShortUrls": [],
-      "inReplyToId": null,
-      "retweetOf": null,
-      "quoted": null,
-      "repliedTo": null
-    },
-    {
-      "id": "761775459240436833",
-      "syntheticId": true,
-      "text": "[](https://x.com/CeloAlze/status/2132356735092367533) [](https://x.com/CeloAlze) [Celo Alze](https://x.com/CeloAlze)[@CeloAlze](https://x.com/CeloAlze) [1h](https://x.com/CeloAlze/status/2132356735092367533) Users who disabled trading while subscribed to Roblox Plus cannot re-enable it after the subscription expires. This blocks their 2 free monthly trades. Confirmed reports on the Developer Forum. [View media](https://x.com/CeloAlze/status/2132356735092367533/photo/1) 173",
-      "createdAt": "2026-12-14T08:06:58.446Z",
-      "lang": null,
-      "authorUsername": "celoalze",
-      "authorName": null,
-      "media": [
-        {
-          "type": "photo",
-          "url": null,
-          "previewUrl": "https://pbs.twimg.com/profile_images/2072062000696328192/if80VG5U_normal.jpg",
-          "alt": null,
-          "width": null,
-          "height": null
-        },
-        {
-          "type": "photo",
-          "url": null,
-          "previewUrl": "https://pbs.twimg.com/media/HZenJqTWYAAlQoL?format=jpg&name=large",
-          "alt": null,
-          "width": null,
-          "height": null
-        }
-      ],
-      "metrics": null,
-      "urls": [],
-      "hashtags": [],
-      "mediaShortUrls": [],
-      "inReplyToId": null,
-      "retweetOf": null,
-      "quoted": null,
-      "repliedTo": null
-    },
-    {
-      "id": "628134900885360423",
-      "syntheticId": true,
-      "text": "[](https://x.com/CeloAlze/status/2132326246126170113) [](https://x.com/CeloAlze) [Celo Alze](https://x.com/CeloAlze)[@CeloAlze](https://x.com/CeloAlze) [4h](https://x.com/CeloAlze/status/2132326246126170113) Roblox released High-Fidelity Motion into Studio Beta. The opt-in system for Character Controller Library uses Motion Matching and Root Motion with 150+ new clips for realistic walks, runs, strafes, and crouches. Existing games stay the same. [Video 2](https://x.com/celoalze) 00:00 204",
-      "createdAt": "2026-12-14T08:06:58.446Z",
-      "lang": null,
-      "authorUsername": "celoalze",
-      "authorName": null,
-      "media": [
-        {
-          "type": "photo",
-          "url": null,
-          "previewUrl": "https://pbs.twimg.com/profile_images/2072062000696328192/if80VG5U_normal.jpg",
-          "alt": null,
-          "width": null,
-          "height": null
-        },
-        {
-          "type": "photo",
-          "url": null,
-          "previewUrl": "https://pbs.twimg.com/ext_tw_video_thumb/2132326240245669888/pu/img/4MfE5uyPdo-nZQ-F?format=jpg&name=medium",
-          "alt": null,
-          "width": null,
-          "height": null
-        }
-      ],
-      "metrics": null,
-      "urls": [],
-      "hashtags": [],
-      "mediaShortUrls": [],
-      "inReplyToId": null,
-      "retweetOf": null,
-      "quoted": null,
-      "repliedTo": null
-    },
-    {
-      "id": "493487703811496288",
-      "syntheticId": true,
-      "text": "[](https://x.com/CeloAlze/status/2132251354571641181) [](https://x.com/CeloAlze) [Celo Alze](https://x.com/CeloAlze)[@CeloAlze](https://x.com/CeloAlze) [8h](https://x.com/CeloAlze/status/2132251354571641181) Roblox experiences are launching holiday updates this weekend. Fischmas in Fisch, Winter Update in Dress to Impress, Glitterfrost in Royale High, Christmas Part 2 in Grow a Garden, and more started December 12. No official platform-wide Christmas event announced yet. [View media](https://x.com/CeloAlze/status/2132251354571641181/photo/1) 248",
-      "createdAt": "2026-12-14T08:06:58.446Z",
-      "lang": null,
-      "authorUsername": "celoalze",
-      "authorName": null,
-      "media": [
-        {
-          "type": "photo",
-          "url": null,
-          "previewUrl": "https://pbs.twimg.com/profile_images/2072062000696328192/if80VG5U_normal.jpg",
-          "alt": null,
-          "width": null,
-          "height": null
-        },
-        {
-          "type": "photo",
-          "url": null,
-          "previewUrl": "https://pbs.twimg.com/media/HZdHTsgWwAAGyca?format=jpg&name=large",
           "alt": null,
           "width": null,
           "height": null
@@ -499,20 +659,9 @@
       "repliedTo": null
     }
   ],
-  "lastFetchAt": "2026-12-14T08:06:58.446Z",
-  "lastSuccessAt": "2026-12-14T08:06:58.446Z",
+  "lastFetchAt": "2026-12-15T02:59:30.945Z",
+  "lastSuccessAt": "2026-12-15T02:59:30.945Z",
   "lastError": null,
-  "source": "jina",
-  "sourceErrors": {
-    "ssr": "SSR x.com/celoalze: HTTP 403 (bloqueio/bot-wall)",
-    "rss:nitter.poast.org": "fetch failed",
-    "rss:nitter.privacyredirect.com": "RSS https://nitter.privacyredirect.com/celoalze/rss: HTTP 403",
-    "rss:nitter.tiekoetter.com": "RSS https://nitter.tiekoetter.com/celoalze/rss: nao retornou RSS (anti-bot/bloqueio?)",
-    "rss:nuku.trabun.org": "RSS https://nuku.trabun.org/celoalze/rss: HTTP 403",
-    "rss:nitter.catsarch.com": "RSS https://nitter.catsarch.com/celoalze/rss: HTTP 429",
-    "rss:nitter.kareem.one": "fetch failed",
-    "rss:xcancel.com": "RSS https://xcancel.com/celoalze/rss: HTTP 451",
-    "guest": "Guest: nao consegui extrair o bearer do web client (defina X_GUEST_BEARER)",
-    "syndication": "Syndication: resposta vazia"
-  }
+  "source": "ssr",
+  "sourceErrors": {}
 }
