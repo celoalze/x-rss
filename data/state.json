@@ -765,6 +765,24 @@
       "repliedTo": null
     },
     {
+      "id": "936262425431073500",
+      "syntheticId": true,
+      "text": "Roblox is adding frame rate cap options of 20 and 30 FPS for low-end devices. iOS users can already play at 120 FPS, with Android support expected later.",
+      "createdAt": "2026-12-16T20:01:58.074Z",
+      "lang": null,
+      "authorUsername": "celoalze",
+      "authorName": null,
+      "media": [],
+      "metrics": null,
+      "urls": [],
+      "hashtags": [],
+      "mediaShortUrls": [],
+      "inReplyToId": null,
+      "retweetOf": null,
+      "quoted": null,
+      "repliedTo": null
+    },
+    {
       "id": "823473500932590515",
       "syntheticId": true,
       "text": "Top Roblox games launched second-wave Christmas events Dec 12. Steal a Brainrot, Grow a Garden, Dead Rails, Murderers VS Sheriffs and Fish It added holiday content and rewards.",
@@ -787,6 +805,24 @@
       "syntheticId": true,
       "text": "Roblox partners with Codashop so players in Southeast Asia can buy Robux directly using local payment methods. Available in 8 markets. Limited 5% discount in Indonesia, Malaysia, Philippines, Singapore and Thailand.",
       "createdAt": "2026-12-15T22:55:32.828Z",
+      "lang": null,
+      "authorUsername": "celoalze",
+      "authorName": null,
+      "media": [],
+      "metrics": null,
+      "urls": [],
+      "hashtags": [],
+      "mediaShortUrls": [],
+      "inReplyToId": null,
+      "retweetOf": null,
+      "quoted": null,
+      "repliedTo": null
+    },
+    {
+      "id": "371266129373789560",
+      "syntheticId": true,
+      "text": "Roblox has added an official server location in the Philippines. Players there should see lower latency and better connection quality for multiplayer experiences.",
+      "createdAt": "2026-12-16T20:01:58.074Z",
       "lang": null,
       "authorUsername": "celoalze",
       "authorName": null,
@@ -871,11 +907,49 @@
       "retweetOf": null,
       "quoted": null,
       "repliedTo": null
+    },
+    {
+      "id": "11919279388716680",
+      "syntheticId": true,
+      "text": "Roblox Rivals joins Esports Nations Cup 2027. 32 players compete 1v1 for $250k in November. Qualifiers start now via in-game leaderboards and February online events. First Roblox title in major nation-based global esports.",
+      "createdAt": "2026-12-16T20:01:58.074Z",
+      "lang": null,
+      "authorUsername": "celoalze",
+      "authorName": null,
+      "media": [
+        {
+          "type": "photo",
+          "url": null,
+          "previewUrl": "https://pbs.twimg.com/ext_tw_video_thumb/2133262754915942400/pu/img/5VxBksSsvbjMFwDf?format=jpg&name=medium",
+          "alt": null,
+          "width": null,
+          "height": null
+        }
+      ],
+      "metrics": null,
+      "urls": [],
+      "hashtags": [],
+      "mediaShortUrls": [],
+      "inReplyToId": null,
+      "retweetOf": null,
+      "quoted": null,
+      "repliedTo": null
     }
   ],
-  "lastFetchAt": "2026-12-16T10:10:58.822Z",
-  "lastSuccessAt": "2026-12-16T10:10:58.822Z",
+  "lastFetchAt": "2026-12-16T20:01:58.074Z",
+  "lastSuccessAt": "2026-12-16T20:01:58.074Z",
   "lastError": null,
-  "source": "ssr",
-  "sourceErrors": {}
+  "source": "jina",
+  "sourceErrors": {
+    "ssr": "SSR x.com/celoalze: HTTP 403 (bloqueio/bot-wall)",
+    "rss:nitter.poast.org": "fetch failed",
+    "rss:nitter.privacyredirect.com": "RSS https://nitter.privacyredirect.com/celoalze/rss: HTTP 403",
+    "rss:nitter.tiekoetter.com": "RSS https://nitter.tiekoetter.com/celoalze/rss: nao retornou RSS (anti-bot/bloqueio?)",
+    "rss:nuku.trabun.org": "RSS https://nuku.trabun.org/celoalze/rss: HTTP 403",
+    "rss:nitter.catsarch.com": "RSS https://nitter.catsarch.com/celoalze/rss: HTTP 429",
+    "rss:nitter.kareem.one": "RSS https://nitter.kareem.one/celoalze/rss: HTTP 502",
+    "rss:xcancel.com": "RSS https://xcancel.com/celoalze/rss: HTTP 451",
+    "guest": "Guest: nao consegui extrair o bearer do web client (defina X_GUEST_BEARER)",
+    "syndication": "Syndication: resposta vazia"
+  }
 }
