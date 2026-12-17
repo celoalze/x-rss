@@ -979,6 +979,60 @@
       "repliedTo": null
     },
     {
+      "id": "389773205101940734",
+      "syntheticId": true,
+      "text": "Giftsplosion returns after 11 years. The classic holiday event starts December 17. Players can hunt free gifts and unlock exclusive avatar items as gift boxes rain down across experiences.",
+      "createdAt": "2026-12-17T15:01:07.763Z",
+      "lang": null,
+      "authorUsername": "celoalze",
+      "authorName": null,
+      "media": [
+        {
+          "type": "photo",
+          "url": null,
+          "previewUrl": "https://pbs.twimg.com/ext_tw_video_thumb/2133492311673720832/pu/img/iv7nZ-Cyei2bOMzK?format=jpg&name=medium",
+          "alt": null,
+          "width": null,
+          "height": null
+        }
+      ],
+      "metrics": null,
+      "urls": [],
+      "hashtags": [],
+      "mediaShortUrls": [],
+      "inReplyToId": null,
+      "retweetOf": null,
+      "quoted": null,
+      "repliedTo": null
+    },
+    {
+      "id": "296991405828098278",
+      "syntheticId": true,
+      "text": "Roblox uploaded five New Years 2027 themed items for gift cards. The set includes the New Year’s Ball Hat, Party Capybara, Royalty Crown, Sparkler Headband, and Midnight Hour Wings.",
+      "createdAt": "2026-12-17T15:01:07.763Z",
+      "lang": null,
+      "authorUsername": "celoalze",
+      "authorName": null,
+      "media": [
+        {
+          "type": "photo",
+          "url": null,
+          "previewUrl": "https://pbs.twimg.com/ext_tw_video_thumb/2133535483921584129/pu/img/__FotILguNWHb6Pe?format=jpg&name=medium",
+          "alt": null,
+          "width": null,
+          "height": null
+        }
+      ],
+      "metrics": null,
+      "urls": [],
+      "hashtags": [],
+      "mediaShortUrls": [],
+      "inReplyToId": null,
+      "retweetOf": null,
+      "quoted": null,
+      "repliedTo": null
+    },
+    {
       "id": "296637433356596251",
       "syntheticId": true,
       "text": "Roblox is introducing pre-roll video ads that play while games load. Players can skip after 5 seconds. Roblox Plus subscribers skip them entirely.",
@@ -1051,8 +1105,8 @@
       "repliedTo": null
     }
   ],
-  "lastFetchAt": "2026-12-17T07:44:14.267Z",
-  "lastSuccessAt": "2026-12-17T07:44:14.267Z",
+  "lastFetchAt": "2026-12-17T15:01:07.763Z",
+  "lastSuccessAt": "2026-12-17T15:01:07.763Z",
   "lastError": null,
   "source": "jina",
   "sourceErrors": {
@@ -1062,7 +1116,7 @@
     "rss:nitter.tiekoetter.com": "RSS https://nitter.tiekoetter.com/celoalze/rss: nao retornou RSS (anti-bot/bloqueio?)",
     "rss:nuku.trabun.org": "RSS https://nuku.trabun.org/celoalze/rss: HTTP 403",
     "rss:nitter.catsarch.com": "RSS https://nitter.catsarch.com/celoalze/rss: HTTP 429",
-    "rss:nitter.kareem.one": "RSS https://nitter.kareem.one/celoalze/rss: HTTP 502",
+    "rss:nitter.kareem.one": "This operation was aborted",
     "rss:xcancel.com": "RSS https://xcancel.com/celoalze/rss: HTTP 451",
     "guest": "Guest: nao consegui extrair o bearer do web client (defina X_GUEST_BEARER)",
     "syndication": "Syndication: resposta vazia"
