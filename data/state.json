@@ -8,8 +8,168 @@
     "description": null,
     "avatarUrl": null
   },
-  "sinceId": "2133130122433609728",
+  "sinceId": "2133354241041338683",
   "items": [
+    {
+      "id": "2133354241041338683",
+      "text": "Studio now uses up to 18% less memory at startup. MCP agents can edit during live playtests, request permissions, open and save places, and soon build plugins in one session. Agent playtests run at full frame rate in the background. https://t.co/tALghX5Mc6",
+      "createdAt": "2026-12-17T00:11:01.000Z",
+      "lang": "en",
+      "authorUsername": "CeloAlze",
+      "authorName": "Celo Alze",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HZsyYJ0WAAAeUwZ.jpg",
+          "previewUrl": "https://pbs.twimg.com/media/HZsyYJ0WAAAeUwZ.jpg",
+          "alt": null,
+          "width": 888,
+          "height": 1024
+        }
+      ],
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0
+      },
+      "urls": [],
+      "hashtags": [],
+      "mediaShortUrls": [
+        "https://t.co/tALghX5Mc6"
+      ],
+      "inReplyToId": null,
+      "retweetOf": null,
+      "quoted": null,
+      "repliedTo": null
+    },
+    {
+      "id": "2133308532715888970",
+      "text": "Gamefam: 64% of 300+ Roblox brand activations in 2026 from returning brands. ~200 unique brands. Top 5 campaigns: 5B+ gameplay sessions. 138M DAUs (+102% in 3 years). Avg 2.7 hours daily. https://t.co/kfl3x6LqsM",
+      "createdAt": "2026-12-16T21:09:23.000Z",
+      "lang": "en",
+      "authorUsername": "CeloAlze",
+      "authorName": "Celo Alze",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HZsIzg9XMAAxRnD.jpg",
+          "previewUrl": "https://pbs.twimg.com/media/HZsIzg9XMAAxRnD.jpg",
+          "alt": null,
+          "width": 2499,
+          "height": 1406
+        }
+      ],
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0
+      },
+      "urls": [],
+      "hashtags": [],
+      "mediaShortUrls": [
+        "https://t.co/kfl3x6LqsM"
+      ],
+      "inReplyToId": null,
+      "retweetOf": null,
+      "quoted": null,
+      "repliedTo": null
+    },
+    {
+      "id": "2133262779544945096",
+      "text": "Roblox Rivals joins Esports Nations Cup 2027. 32 players compete 1v1 for $250k in November. Qualifiers start now via in-game leaderboards and February online events. First Roblox title in major nation-based global esports. https://t.co/emIEssH05V",
+      "createdAt": "2026-12-16T18:07:35.000Z",
+      "lang": "en",
+      "authorUsername": "CeloAlze",
+      "authorName": "Celo Alze",
+      "media": [
+        {
+          "type": "video",
+          "url": null,
+          "previewUrl": "https://pbs.twimg.com/ext_tw_video_thumb/2133262754915942400/pu/img/5VxBksSsvbjMFwDf.jpg",
+          "alt": null,
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0
+      },
+      "urls": [],
+      "hashtags": [],
+      "mediaShortUrls": [
+        "https://t.co/emIEssH05V"
+      ],
+      "inReplyToId": null,
+      "retweetOf": null,
+      "quoted": null,
+      "repliedTo": null
+    },
+    {
+      "id": "2133221179531964551",
+      "text": "Roblox has added an official server location in the Philippines. Players there should see lower latency and better connection quality for multiplayer experiences. https://t.co/nYOXPm6qEw",
+      "createdAt": "2026-12-16T15:22:17.000Z",
+      "lang": "en",
+      "authorUsername": "CeloAlze",
+      "authorName": "Celo Alze",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HZq5W9GXYAALsm5.jpg",
+          "previewUrl": "https://pbs.twimg.com/media/HZq5W9GXYAALsm5.jpg",
+          "alt": null,
+          "width": 1200,
+          "height": 600
+        }
+      ],
+      "metrics": {
+        "likes": 2,
+        "retweets": 1,
+        "replies": 0
+      },
+      "urls": [],
+      "hashtags": [],
+      "mediaShortUrls": [
+        "https://t.co/nYOXPm6qEw"
+      ],
+      "inReplyToId": null,
+      "retweetOf": null,
+      "quoted": null,
+      "repliedTo": null
+    },
+    {
+      "id": "2133174406356557943",
+      "text": "Roblox is adding frame rate cap options of 20 and 30 FPS for low-end devices. iOS users can already play at 120 FPS, with Android support expected later. https://t.co/DUWcHbcqL7",
+      "createdAt": "2026-12-16T12:16:25.000Z",
+      "lang": "en",
+      "authorUsername": "CeloAlze",
+      "authorName": "Celo Alze",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HZqO0ZpXUAAJM5j.jpg",
+          "previewUrl": "https://pbs.twimg.com/media/HZqO0ZpXUAAJM5j.jpg",
+          "alt": null,
+          "width": 1199,
+          "height": 606
+        }
+      ],
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0
+      },
+      "urls": [],
+      "hashtags": [],
+      "mediaShortUrls": [
+        "https://t.co/DUWcHbcqL7"
+      ],
+      "inReplyToId": null,
+      "retweetOf": null,
+      "quoted": null,
+      "repliedTo": null
+    },
     {
       "id": "2133130122433609728",
       "text": "Roblox players created over one million games in a single day after Build, the AI game creation tool, rolled out in the US. Most AI-generated titles went unplayed, highlighting a surge in quantity over quality as creation jumped 512% since September. https://t.co/b0jStL6yis",
@@ -765,24 +925,6 @@
       "repliedTo": null
     },
     {
-      "id": "936262425431073500",
-      "syntheticId": true,
-      "text": "Roblox is adding frame rate cap options of 20 and 30 FPS for low-end devices. iOS users can already play at 120 FPS, with Android support expected later.",
-      "createdAt": "2026-12-16T20:01:58.074Z",
-      "lang": null,
-      "authorUsername": "celoalze",
-      "authorName": null,
-      "media": [],
-      "metrics": null,
-      "urls": [],
-      "hashtags": [],
-      "mediaShortUrls": [],
-      "inReplyToId": null,
-      "retweetOf": null,
-      "quoted": null,
-      "repliedTo": null
-    },
-    {
       "id": "823473500932590515",
       "syntheticId": true,
       "text": "Top Roblox games launched second-wave Christmas events Dec 12. Steal a Brainrot, Grow a Garden, Dead Rails, Murderers VS Sheriffs and Fish It added holiday content and rewards.",
@@ -805,24 +947,6 @@
       "syntheticId": true,
       "text": "Roblox partners with Codashop so players in Southeast Asia can buy Robux directly using local payment methods. Available in 8 markets. Limited 5% discount in Indonesia, Malaysia, Philippines, Singapore and Thailand.",
       "createdAt": "2026-12-15T22:55:32.828Z",
-      "lang": null,
-      "authorUsername": "celoalze",
-      "authorName": null,
-      "media": [],
-      "metrics": null,
-      "urls": [],
-      "hashtags": [],
-      "mediaShortUrls": [],
-      "inReplyToId": null,
-      "retweetOf": null,
-      "quoted": null,
-      "repliedTo": null
-    },
-    {
-      "id": "371266129373789560",
-      "syntheticId": true,
-      "text": "Roblox has added an official server location in the Philippines. Players there should see lower latency and better connection quality for multiplayer experiences.",
-      "createdAt": "2026-12-16T20:01:58.074Z",
       "lang": null,
       "authorUsername": "celoalze",
       "authorName": null,
@@ -907,49 +1031,11 @@
       "retweetOf": null,
       "quoted": null,
       "repliedTo": null
-    },
-    {
-      "id": "11919279388716680",
-      "syntheticId": true,
-      "text": "Roblox Rivals joins Esports Nations Cup 2027. 32 players compete 1v1 for $250k in November. Qualifiers start now via in-game leaderboards and February online events. First Roblox title in major nation-based global esports.",
-      "createdAt": "2026-12-16T20:01:58.074Z",
-      "lang": null,
-      "authorUsername": "celoalze",
-      "authorName": null,
-      "media": [
-        {
-          "type": "photo",
-          "url": null,
-          "previewUrl": "https://pbs.twimg.com/ext_tw_video_thumb/2133262754915942400/pu/img/5VxBksSsvbjMFwDf?format=jpg&name=medium",
-          "alt": null,
-          "width": null,
-          "height": null
-        }
-      ],
-      "metrics": null,
-      "urls": [],
-      "hashtags": [],
-      "mediaShortUrls": [],
-      "inReplyToId": null,
-      "retweetOf": null,
-      "quoted": null,
-      "repliedTo": null
     }
   ],
-  "lastFetchAt": "2026-12-16T20:01:58.074Z",
-  "lastSuccessAt": "2026-12-16T20:01:58.074Z",
+  "lastFetchAt": "2026-12-17T01:24:09.716Z",
+  "lastSuccessAt": "2026-12-17T01:24:09.716Z",
   "lastError": null,
-  "source": "jina",
-  "sourceErrors": {
-    "ssr": "SSR x.com/celoalze: HTTP 403 (bloqueio/bot-wall)",
-    "rss:nitter.poast.org": "fetch failed",
-    "rss:nitter.privacyredirect.com": "RSS https://nitter.privacyredirect.com/celoalze/rss: HTTP 403",
-    "rss:nitter.tiekoetter.com": "RSS https://nitter.tiekoetter.com/celoalze/rss: nao retornou RSS (anti-bot/bloqueio?)",
-    "rss:nuku.trabun.org": "RSS https://nuku.trabun.org/celoalze/rss: HTTP 403",
-    "rss:nitter.catsarch.com": "RSS https://nitter.catsarch.com/celoalze/rss: HTTP 429",
-    "rss:nitter.kareem.one": "RSS https://nitter.kareem.one/celoalze/rss: HTTP 502",
-    "rss:xcancel.com": "RSS https://xcancel.com/celoalze/rss: HTTP 451",
-    "guest": "Guest: nao consegui extrair o bearer do web client (defina X_GUEST_BEARER)",
-    "syndication": "Syndication: resposta vazia"
-  }
+  "source": "ssr",
+  "sourceErrors": {}
 }
