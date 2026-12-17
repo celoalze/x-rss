@@ -5,7 +5,7 @@
     <link>https://x.com/CeloAlze</link>
     <description>Ultimos posts de @CeloAlze no X/Twitter, gerados automaticamente.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Thu, 17 Dec 2026 19:42:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 23:34:32 GMT</lastBuildDate>
     <atom:link href="https://celoalze.github.io/x-rss/rss.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Studio now uses up to 18% less memory at startup. MCP agents can edit during live playtests, request permissions, open a</title>
@@ -318,6 +318,14 @@
       <pubDate>Thu, 17 Dec 2026 19:41:53 GMT</pubDate>
       <dc:creator>@celoalze</dc:creator>
       <description>Giftsplosion returns after 11 years. The classic holiday event starts December 17. Players can hunt free gifts and unlock exclusive avatar items as gift boxes rain down across experiences. Video 9</description>
+    </item>
+    <item>
+      <title>Studio now supports multiple Team Tests in the same place at the same time. Collaborators can test separate changes inde</title>
+      <link>https://x.com/celoalze/status/52044310747180238</link>
+      <guid isPermaLink="true">https://x.com/celoalze/status/52044310747180238</guid>
+      <pubDate>Thu, 17 Dec 2026 23:34:24 GMT</pubDate>
+      <dc:creator>@celoalze</dc:creator>
+      <description>Studio now supports multiple Team Tests in the same place at the same time. Collaborators can test separate changes independently without interrupting each other. Active sessions appear in the testing modes dropdown so you can see who is testing and join any session.</description>
     </item>
     <item>
       <title>Family Zone and Save the Krusty Krab launched a collaboration. Complete missions in sequence across both experiences to </title>

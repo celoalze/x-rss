@@ -1186,6 +1186,24 @@
       "repliedTo": null
     },
     {
+      "id": "52044310747180238",
+      "syntheticId": true,
+      "text": "Studio now supports multiple Team Tests in the same place at the same time. Collaborators can test separate changes independently without interrupting each other. Active sessions appear in the testing modes dropdown so you can see who is testing and join any session.",
+      "createdAt": "2026-12-17T23:34:24.576Z",
+      "lang": null,
+      "authorUsername": "celoalze",
+      "authorName": null,
+      "media": [],
+      "metrics": null,
+      "urls": [],
+      "hashtags": [],
+      "mediaShortUrls": [],
+      "inReplyToId": null,
+      "retweetOf": null,
+      "quoted": null,
+      "repliedTo": null
+    },
+    {
       "id": "47882538164180431",
       "syntheticId": true,
       "text": "Family Zone and Save the Krusty Krab launched a collaboration. Complete missions in sequence across both experiences to claim the free UGC item Hash-Slinging Back Slasher.",
@@ -1204,8 +1222,8 @@
       "repliedTo": null
     }
   ],
-  "lastFetchAt": "2026-12-17T19:41:53.538Z",
-  "lastSuccessAt": "2026-12-17T19:41:53.538Z",
+  "lastFetchAt": "2026-12-17T23:34:24.576Z",
+  "lastSuccessAt": "2026-12-17T23:34:24.576Z",
   "lastError": null,
   "source": "jina",
   "sourceErrors": {
