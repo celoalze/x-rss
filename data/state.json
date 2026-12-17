@@ -871,6 +871,24 @@
       "repliedTo": null
     },
     {
+      "id": "1069546731140707882",
+      "syntheticId": true,
+      "text": "Giftsplosion is now live after 11 years. The classic holiday event is open, letting players hunt free gifts and unlock exclusive avatar items as gift boxes rain down across experiences.",
+      "createdAt": "2026-12-17T19:41:53.538Z",
+      "lang": null,
+      "authorUsername": "celoalze",
+      "authorName": null,
+      "media": [],
+      "metrics": null,
+      "urls": [],
+      "hashtags": [],
+      "mediaShortUrls": [],
+      "inReplyToId": null,
+      "retweetOf": null,
+      "quoted": null,
+      "repliedTo": null
+    },
+    {
       "id": "1049443559343275558",
       "syntheticId": true,
       "text": "Roblox is testing standalone apps for individual games on the App Store and Google Play. Download a game as its own app, sign in with your Roblox account, and play with the same Robux, items, friends, and safety features. Early access, expanding by studio choice.",
@@ -943,6 +961,33 @@
       "repliedTo": null
     },
     {
+      "id": "1026933885773270560",
+      "syntheticId": true,
+      "text": "Roblox uploaded five New Years 2027 themed items for gift cards. The set includes the New Year’s Ball Hat, Party Capybara, Royalty Crown, Sparkler Headband, and Midnight Hour Wings. Video 8",
+      "createdAt": "2026-12-17T19:41:53.538Z",
+      "lang": null,
+      "authorUsername": "celoalze",
+      "authorName": null,
+      "media": [
+        {
+          "type": "photo",
+          "url": null,
+          "previewUrl": "https://pbs.twimg.com/ext_tw_video_thumb/2133535483921584129/pu/img/__FotILguNWHb6Pe?format=jpg&name=medium",
+          "alt": null,
+          "width": null,
+          "height": null
+        }
+      ],
+      "metrics": null,
+      "urls": [],
+      "hashtags": [],
+      "mediaShortUrls": [],
+      "inReplyToId": null,
+      "retweetOf": null,
+      "quoted": null,
+      "repliedTo": null
+    },
+    {
       "id": "823473500932590515",
       "syntheticId": true,
       "text": "Top Roblox games launched second-wave Christmas events Dec 12. Steal a Brainrot, Grow a Garden, Dead Rails, Murderers VS Sheriffs and Fish It added holiday content and rewards.",
@@ -969,6 +1014,33 @@
       "authorUsername": "celoalze",
       "authorName": null,
       "media": [],
+      "metrics": null,
+      "urls": [],
+      "hashtags": [],
+      "mediaShortUrls": [],
+      "inReplyToId": null,
+      "retweetOf": null,
+      "quoted": null,
+      "repliedTo": null
+    },
+    {
+      "id": "512214033590146131",
+      "syntheticId": true,
+      "text": "New League of Legends and Teamfight Tactics avatar items just hit the Marketplace. The collab celebrates the launches of Wreck the Nexus and Spatula Smackdown, including the Choncc hat and exclusive pieces. Video 7",
+      "createdAt": "2026-12-17T19:41:53.538Z",
+      "lang": null,
+      "authorUsername": "celoalze",
+      "authorName": null,
+      "media": [
+        {
+          "type": "photo",
+          "url": null,
+          "previewUrl": "https://pbs.twimg.com/ext_tw_video_thumb/2133586229857746944/pu/img/zlfBQF-tCETvIiEj?format=jpg&name=medium",
+          "alt": null,
+          "width": null,
+          "height": null
+        }
+      ],
       "metrics": null,
       "urls": [],
       "hashtags": [],
@@ -1087,6 +1159,33 @@
       "repliedTo": null
     },
     {
+      "id": "147579159910168276",
+      "syntheticId": true,
+      "text": "Giftsplosion returns after 11 years. The classic holiday event starts December 17. Players can hunt free gifts and unlock exclusive avatar items as gift boxes rain down across experiences. Video 9",
+      "createdAt": "2026-12-17T19:41:53.538Z",
+      "lang": null,
+      "authorUsername": "celoalze",
+      "authorName": null,
+      "media": [
+        {
+          "type": "photo",
+          "url": null,
+          "previewUrl": "https://pbs.twimg.com/ext_tw_video_thumb/2133492311673720832/pu/img/iv7nZ-Cyei2bOMzK?format=jpg&name=medium",
+          "alt": null,
+          "width": null,
+          "height": null
+        }
+      ],
+      "metrics": null,
+      "urls": [],
+      "hashtags": [],
+      "mediaShortUrls": [],
+      "inReplyToId": null,
+      "retweetOf": null,
+      "quoted": null,
+      "repliedTo": null
+    },
+    {
       "id": "47882538164180431",
       "syntheticId": true,
       "text": "Family Zone and Save the Krusty Krab launched a collaboration. Complete missions in sequence across both experiences to claim the free UGC item Hash-Slinging Back Slasher.",
@@ -1105,8 +1204,8 @@
       "repliedTo": null
     }
   ],
-  "lastFetchAt": "2026-12-17T15:01:07.763Z",
-  "lastSuccessAt": "2026-12-17T15:01:07.763Z",
+  "lastFetchAt": "2026-12-17T19:41:53.538Z",
+  "lastSuccessAt": "2026-12-17T19:41:53.538Z",
   "lastError": null,
   "source": "jina",
   "sourceErrors": {
@@ -1116,7 +1215,7 @@
     "rss:nitter.tiekoetter.com": "RSS https://nitter.tiekoetter.com/celoalze/rss: nao retornou RSS (anti-bot/bloqueio?)",
     "rss:nuku.trabun.org": "RSS https://nuku.trabun.org/celoalze/rss: HTTP 403",
     "rss:nitter.catsarch.com": "RSS https://nitter.catsarch.com/celoalze/rss: HTTP 429",
-    "rss:nitter.kareem.one": "This operation was aborted",
+    "rss:nitter.kareem.one": "RSS https://nitter.kareem.one/celoalze/rss: HTTP 502",
     "rss:xcancel.com": "RSS https://xcancel.com/celoalze/rss: HTTP 451",
     "guest": "Guest: nao consegui extrair o bearer do web client (defina X_GUEST_BEARER)",
     "syndication": "Syndication: resposta vazia"
