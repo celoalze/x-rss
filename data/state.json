@@ -8,35 +8,81 @@
     "description": null,
     "avatarUrl": null
   },
-  "sinceId": "2133855033091408305",
+  "sinceId": "2133945738732224932",
   "items": [
     {
-      "id": "2133855033091408305",
-      "text": "Brookhaven RP's Winter Festival starts today. Race down a huge ski mountain, skate the ice rink, and open a daily door on the giant Advent calendar for festive rewards through January 1. https://t.co/9DWDv38MLA",
-      "createdAt": "2026-12-18T09:20:59.000Z",
-      "lang": "en",
-      "authorUsername": "CeloAlze",
-      "authorName": "Celo Alze",
+      "id": "2133945738732224932",
+      "syntheticId": false,
+      "text": "Roblox teased possible marketplace releases during Giftsplosion, including potential LimitedU drops. Wearable giftbox accessories will be available, chosen at each Unwrapping Day based on the most popular box design at the time. View media View media 125",
+      "createdAt": "2026-12-18T15:56:00.097Z",
+      "lang": null,
+      "authorUsername": "celoalze",
+      "authorName": null,
       "media": [
         {
           "type": "photo",
-          "url": "https://pbs.twimg.com/media/HZz52FTXwAA0CEt.jpg",
-          "previewUrl": "https://pbs.twimg.com/media/HZz52FTXwAA0CEt.jpg",
+          "url": null,
+          "previewUrl": "https://pbs.twimg.com/profile_images/2072062000696328192/if80VG5U_normal.jpg",
           "alt": null,
-          "width": 768,
-          "height": 432
+          "width": null,
+          "height": null
+        },
+        {
+          "type": "photo",
+          "url": null,
+          "previewUrl": "https://pbs.twimg.com/media/HZ1MV2zXcAAW_a6?format=jpg&name=large",
+          "alt": null,
+          "width": null,
+          "height": null
+        },
+        {
+          "type": "photo",
+          "url": null,
+          "previewUrl": "https://pbs.twimg.com/media/HZ1MV2_XAAAEGXB?format=jpg&name=large",
+          "alt": null,
+          "width": null,
+          "height": null
         }
       ],
-      "metrics": {
-        "likes": 0,
-        "retweets": 0,
-        "replies": 0
-      },
+      "metrics": null,
       "urls": [],
       "hashtags": [],
-      "mediaShortUrls": [
-        "https://t.co/9DWDv38MLA"
+      "mediaShortUrls": [],
+      "inReplyToId": null,
+      "retweetOf": null,
+      "quoted": null,
+      "repliedTo": null
+    },
+    {
+      "id": "2133855033091408305",
+      "syntheticId": false,
+      "text": "Brookhaven RP's Winter Festival starts today. Race down a huge ski mountain, skate the ice rink, and open a daily door on the giant Advent calendar for festive rewards through January 1. View media 154",
+      "createdAt": "2026-12-18T09:20:59.000Z",
+      "lang": null,
+      "authorUsername": "celoalze",
+      "authorName": null,
+      "media": [
+        {
+          "type": "photo",
+          "url": null,
+          "previewUrl": "https://pbs.twimg.com/profile_images/2072062000696328192/if80VG5U_normal.jpg",
+          "alt": null,
+          "width": null,
+          "height": null
+        },
+        {
+          "type": "photo",
+          "url": null,
+          "previewUrl": "https://pbs.twimg.com/media/HZz52FTXwAA0CEt?format=jpg&name=large",
+          "alt": null,
+          "width": null,
+          "height": null
+        }
       ],
+      "metrics": null,
+      "urls": [],
+      "hashtags": [],
+      "mediaShortUrls": [],
       "inReplyToId": null,
       "retweetOf": null,
       "quoted": null,
@@ -44,31 +90,34 @@
     },
     {
       "id": "2133760523225174431",
-      "text": "Your personalized 2026 Roblox Replay is live. It highlights games played for 10+ minutes, friends you spent time with, and activity insights from January 1 to November 30. Check the app notification or Home banner, or visit the web version. https://t.co/9YtQEQeiy0",
+      "syntheticId": false,
+      "text": "Your personalized 2026 Roblox Replay is live. It highlights games played for 10+ minutes, friends you spent time with, and activity insights from January 1 to November 30. Check the app notification or Home banner, or visit the web version. View media 253",
       "createdAt": "2026-12-18T03:05:26.000Z",
-      "lang": "en",
-      "authorUsername": "CeloAlze",
-      "authorName": "Celo Alze",
+      "lang": null,
+      "authorUsername": "celoalze",
+      "authorName": null,
       "media": [
         {
           "type": "photo",
-          "url": "https://pbs.twimg.com/media/HZyj45UW0AAft4X.jpg",
-          "previewUrl": "https://pbs.twimg.com/media/HZyj45UW0AAft4X.jpg",
+          "url": null,
+          "previewUrl": "https://pbs.twimg.com/profile_images/2072062000696328192/if80VG5U_normal.jpg",
           "alt": null,
-          "width": 1920,
-          "height": 1080
+          "width": null,
+          "height": null
+        },
+        {
+          "type": "photo",
+          "url": null,
+          "previewUrl": "https://pbs.twimg.com/media/HZyj45UW0AAft4X?format=jpg&name=large",
+          "alt": null,
+          "width": null,
+          "height": null
         }
       ],
-      "metrics": {
-        "likes": 0,
-        "retweets": 0,
-        "replies": 0
-      },
+      "metrics": null,
       "urls": [],
       "hashtags": [],
-      "mediaShortUrls": [
-        "https://t.co/9YtQEQeiy0"
-      ],
+      "mediaShortUrls": [],
       "inReplyToId": null,
       "retweetOf": null,
       "quoted": null,
@@ -76,31 +125,34 @@
     },
     {
       "id": "2133716598175236207",
-      "text": "New Game Server API beta lets tools, pipelines, and AI agents start Team Test or Team Create servers without opening Studio. Send Luau scripts, get results and logs, then stop the server. Available as Open Cloud API. https://t.co/wcYQLMWJ68",
+      "syntheticId": false,
+      "text": "New Game Server API beta lets tools, pipelines, and AI agents start Team Test or Team Create servers without opening Studio. Send Luau scripts, get results and logs, then stop the server. Available as Open Cloud API. View media 182",
       "createdAt": "2026-12-18T00:10:54.000Z",
-      "lang": "en",
-      "authorUsername": "CeloAlze",
-      "authorName": "Celo Alze",
+      "lang": null,
+      "authorUsername": "celoalze",
+      "authorName": null,
       "media": [
         {
           "type": "photo",
-          "url": "https://pbs.twimg.com/media/HZx78ILWcAENy8u.jpg",
-          "previewUrl": "https://pbs.twimg.com/media/HZx78ILWcAENy8u.jpg",
+          "url": null,
+          "previewUrl": "https://pbs.twimg.com/profile_images/2072062000696328192/if80VG5U_normal.jpg",
           "alt": null,
-          "width": 640,
-          "height": 504
+          "width": null,
+          "height": null
+        },
+        {
+          "type": "photo",
+          "url": null,
+          "previewUrl": "https://pbs.twimg.com/media/HZx78ILWcAENy8u?format=jpg&name=large",
+          "alt": null,
+          "width": null,
+          "height": null
         }
       ],
-      "metrics": {
-        "likes": 0,
-        "retweets": 0,
-        "replies": 0
-      },
+      "metrics": null,
       "urls": [],
       "hashtags": [],
-      "mediaShortUrls": [
-        "https://t.co/wcYQLMWJ68"
-      ],
+      "mediaShortUrls": [],
       "inReplyToId": null,
       "retweetOf": null,
       "quoted": null,
@@ -108,31 +160,34 @@
     },
     {
       "id": "2133671943932911738",
-      "text": "Studio now supports multiple Team Tests in the same place at the same time. Collaborators can test separate changes independently without interrupting each other. Active sessions appear in the testing modes dropdown so you can see who is testing and join any session. https://t.co/orKB6r47dT",
+      "syntheticId": false,
+      "text": "Studio now supports multiple Team Tests in the same place at the same time. Collaborators can test separate changes independently without interrupting each other. Active sessions appear in the testing modes dropdown so you can see who is testing and join any session. View media 212",
       "createdAt": "2026-12-17T21:13:27.000Z",
-      "lang": "en",
-      "authorUsername": "CeloAlze",
-      "authorName": "Celo Alze",
+      "lang": null,
+      "authorUsername": "celoalze",
+      "authorName": null,
       "media": [
         {
           "type": "photo",
-          "url": "https://pbs.twimg.com/media/HZxTU4sXwAAtUxu.jpg",
-          "previewUrl": "https://pbs.twimg.com/media/HZxTU4sXwAAtUxu.jpg",
+          "url": null,
+          "previewUrl": "https://pbs.twimg.com/profile_images/2072062000696328192/if80VG5U_normal.jpg",
           "alt": null,
-          "width": 640,
-          "height": 420
+          "width": null,
+          "height": null
+        },
+        {
+          "type": "photo",
+          "url": null,
+          "previewUrl": "https://pbs.twimg.com/media/HZxTU4sXwAAtUxu?format=jpg&name=large",
+          "alt": null,
+          "width": null,
+          "height": null
         }
       ],
-      "metrics": {
-        "likes": 0,
-        "retweets": 0,
-        "replies": 0
-      },
+      "metrics": null,
       "urls": [],
       "hashtags": [],
-      "mediaShortUrls": [
-        "https://t.co/orKB6r47dT"
-      ],
+      "mediaShortUrls": [],
       "inReplyToId": null,
       "retweetOf": null,
       "quoted": null,
@@ -1418,9 +1473,20 @@
       "repliedTo": null
     }
   ],
-  "lastFetchAt": "2026-12-18T09:27:04.701Z",
-  "lastSuccessAt": "2026-12-18T09:27:04.701Z",
+  "lastFetchAt": "2026-12-18T15:56:00.097Z",
+  "lastSuccessAt": "2026-12-18T15:56:00.097Z",
   "lastError": null,
-  "source": "ssr",
-  "sourceErrors": {}
+  "source": "jina",
+  "sourceErrors": {
+    "ssr": "SSR x.com/celoalze: HTTP 403 (bloqueio/bot-wall)",
+    "rss:nitter.poast.org": "fetch failed",
+    "rss:nitter.privacyredirect.com": "RSS https://nitter.privacyredirect.com/celoalze/rss: HTTP 403",
+    "rss:nitter.tiekoetter.com": "RSS https://nitter.tiekoetter.com/celoalze/rss: nao retornou RSS (anti-bot/bloqueio?)",
+    "rss:nuku.trabun.org": "RSS https://nuku.trabun.org/celoalze/rss: HTTP 403",
+    "rss:nitter.catsarch.com": "RSS https://nitter.catsarch.com/celoalze/rss: HTTP 429",
+    "rss:nitter.kareem.one": "RSS https://nitter.kareem.one/celoalze/rss: HTTP 502",
+    "rss:xcancel.com": "RSS https://xcancel.com/celoalze/rss: HTTP 451",
+    "guest": "Guest: nao consegui extrair o bearer do web client (defina X_GUEST_BEARER)",
+    "syndication": "Syndication: resposta vazia"
+  }
 }
