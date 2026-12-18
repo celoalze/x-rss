@@ -8,8 +8,213 @@
     "description": null,
     "avatarUrl": null
   },
-  "sinceId": "2133354241041338683",
+  "sinceId": "2133855033091408305",
   "items": [
+    {
+      "id": "2133855033091408305",
+      "text": "Brookhaven RP's Winter Festival starts today. Race down a huge ski mountain, skate the ice rink, and open a daily door on the giant Advent calendar for festive rewards through January 1. https://t.co/9DWDv38MLA",
+      "createdAt": "2026-12-18T09:20:59.000Z",
+      "lang": "en",
+      "authorUsername": "CeloAlze",
+      "authorName": "Celo Alze",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HZz52FTXwAA0CEt.jpg",
+          "previewUrl": "https://pbs.twimg.com/media/HZz52FTXwAA0CEt.jpg",
+          "alt": null,
+          "width": 768,
+          "height": 432
+        }
+      ],
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0
+      },
+      "urls": [],
+      "hashtags": [],
+      "mediaShortUrls": [
+        "https://t.co/9DWDv38MLA"
+      ],
+      "inReplyToId": null,
+      "retweetOf": null,
+      "quoted": null,
+      "repliedTo": null
+    },
+    {
+      "id": "2133760523225174431",
+      "text": "Your personalized 2026 Roblox Replay is live. It highlights games played for 10+ minutes, friends you spent time with, and activity insights from January 1 to November 30. Check the app notification or Home banner, or visit the web version. https://t.co/9YtQEQeiy0",
+      "createdAt": "2026-12-18T03:05:26.000Z",
+      "lang": "en",
+      "authorUsername": "CeloAlze",
+      "authorName": "Celo Alze",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HZyj45UW0AAft4X.jpg",
+          "previewUrl": "https://pbs.twimg.com/media/HZyj45UW0AAft4X.jpg",
+          "alt": null,
+          "width": 1920,
+          "height": 1080
+        }
+      ],
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0
+      },
+      "urls": [],
+      "hashtags": [],
+      "mediaShortUrls": [
+        "https://t.co/9YtQEQeiy0"
+      ],
+      "inReplyToId": null,
+      "retweetOf": null,
+      "quoted": null,
+      "repliedTo": null
+    },
+    {
+      "id": "2133716598175236207",
+      "text": "New Game Server API beta lets tools, pipelines, and AI agents start Team Test or Team Create servers without opening Studio. Send Luau scripts, get results and logs, then stop the server. Available as Open Cloud API. https://t.co/wcYQLMWJ68",
+      "createdAt": "2026-12-18T00:10:54.000Z",
+      "lang": "en",
+      "authorUsername": "CeloAlze",
+      "authorName": "Celo Alze",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HZx78ILWcAENy8u.jpg",
+          "previewUrl": "https://pbs.twimg.com/media/HZx78ILWcAENy8u.jpg",
+          "alt": null,
+          "width": 640,
+          "height": 504
+        }
+      ],
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0
+      },
+      "urls": [],
+      "hashtags": [],
+      "mediaShortUrls": [
+        "https://t.co/wcYQLMWJ68"
+      ],
+      "inReplyToId": null,
+      "retweetOf": null,
+      "quoted": null,
+      "repliedTo": null
+    },
+    {
+      "id": "2133671943932911738",
+      "text": "Studio now supports multiple Team Tests in the same place at the same time. Collaborators can test separate changes independently without interrupting each other. Active sessions appear in the testing modes dropdown so you can see who is testing and join any session. https://t.co/orKB6r47dT",
+      "createdAt": "2026-12-17T21:13:27.000Z",
+      "lang": "en",
+      "authorUsername": "CeloAlze",
+      "authorName": "Celo Alze",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HZxTU4sXwAAtUxu.jpg",
+          "previewUrl": "https://pbs.twimg.com/media/HZxTU4sXwAAtUxu.jpg",
+          "alt": null,
+          "width": 640,
+          "height": 420
+        }
+      ],
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0
+      },
+      "urls": [],
+      "hashtags": [],
+      "mediaShortUrls": [
+        "https://t.co/orKB6r47dT"
+      ],
+      "inReplyToId": null,
+      "retweetOf": null,
+      "quoted": null,
+      "repliedTo": null
+    },
+    {
+      "id": "2133625007175536946",
+      "text": "Giftsplosion is now live after 11 years. The classic holiday event is open, letting players hunt free gifts and unlock exclusive avatar items as gift boxes rain down across experiences. https://t.co/i0H1uCWk22",
+      "createdAt": "2026-12-17T18:06:57.000Z",
+      "lang": "en",
+      "authorUsername": "CeloAlze",
+      "authorName": "Celo Alze",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HZwooyAXkAA_bWt.jpg",
+          "previewUrl": "https://pbs.twimg.com/media/HZwooyAXkAA_bWt.jpg",
+          "alt": null,
+          "width": 1080,
+          "height": 1080
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HZwoowkWQAAjamf.jpg",
+          "previewUrl": "https://pbs.twimg.com/media/HZwoowkWQAAjamf.jpg",
+          "alt": null,
+          "width": 1080,
+          "height": 1080
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HZwoowqXkAAWepV.jpg",
+          "previewUrl": "https://pbs.twimg.com/media/HZwoowqXkAAWepV.jpg",
+          "alt": null,
+          "width": 1080,
+          "height": 1080
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HZwoowfW4AAXQl8.jpg",
+          "previewUrl": "https://pbs.twimg.com/media/HZwoowfW4AAXQl8.jpg",
+          "alt": null,
+          "width": 1080,
+          "height": 1080
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HZwoowpWYAAlYfC.jpg",
+          "previewUrl": "https://pbs.twimg.com/media/HZwoowpWYAAlYfC.jpg",
+          "alt": null,
+          "width": 1080,
+          "height": 1080
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HZwoowmXMAAzFPM.jpg",
+          "previewUrl": "https://pbs.twimg.com/media/HZwoowmXMAAzFPM.jpg",
+          "alt": null,
+          "width": 1080,
+          "height": 1080
+        }
+      ],
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0
+      },
+      "urls": [],
+      "hashtags": [],
+      "mediaShortUrls": [
+        "https://t.co/i0H1uCWk22",
+        "https://t.co/i0H1uCWk22",
+        "https://t.co/i0H1uCWk22",
+        "https://t.co/i0H1uCWk22",
+        "https://t.co/i0H1uCWk22",
+        "https://t.co/i0H1uCWk22"
+      ],
+      "inReplyToId": null,
+      "retweetOf": null,
+      "quoted": null,
+      "repliedTo": null
+    },
     {
       "id": "2133354241041338683",
       "text": "Studio now uses up to 18% less memory at startup. MCP agents can edit during live playtests, request permissions, open and save places, and soon build plugins in one session. Agent playtests run at full frame rate in the background. https://t.co/tALghX5Mc6",
@@ -871,24 +1076,6 @@
       "repliedTo": null
     },
     {
-      "id": "1069546731140707882",
-      "syntheticId": true,
-      "text": "Giftsplosion is now live after 11 years. The classic holiday event is open, letting players hunt free gifts and unlock exclusive avatar items as gift boxes rain down across experiences.",
-      "createdAt": "2026-12-17T19:41:53.538Z",
-      "lang": null,
-      "authorUsername": "celoalze",
-      "authorName": null,
-      "media": [],
-      "metrics": null,
-      "urls": [],
-      "hashtags": [],
-      "mediaShortUrls": [],
-      "inReplyToId": null,
-      "retweetOf": null,
-      "quoted": null,
-      "repliedTo": null
-    },
-    {
       "id": "1049443559343275558",
       "syntheticId": true,
       "text": "Roblox is testing standalone apps for individual games on the App Store and Google Play. Download a game as its own app, sign in with your Roblox account, and play with the same Robux, items, friends, and safety features. Early access, expanding by studio choice.",
@@ -1041,24 +1228,6 @@
           "height": null
         }
       ],
-      "metrics": null,
-      "urls": [],
-      "hashtags": [],
-      "mediaShortUrls": [],
-      "inReplyToId": null,
-      "retweetOf": null,
-      "quoted": null,
-      "repliedTo": null
-    },
-    {
-      "id": "499689354170283356",
-      "syntheticId": true,
-      "text": "New Game Server API beta lets tools, pipelines, and AI agents start Team Test or Team Create servers without opening Studio. Send Luau scripts, get results and logs, then stop the server. Available as Open Cloud API.",
-      "createdAt": "2026-12-18T02:42:45.448Z",
-      "lang": null,
-      "authorUsername": "celoalze",
-      "authorName": null,
-      "media": [],
       "metrics": null,
       "urls": [],
       "hashtags": [],
@@ -1231,24 +1400,6 @@
       "repliedTo": null
     },
     {
-      "id": "52044310747180238",
-      "syntheticId": true,
-      "text": "Studio now supports multiple Team Tests in the same place at the same time. Collaborators can test separate changes independently without interrupting each other. Active sessions appear in the testing modes dropdown so you can see who is testing and join any session.",
-      "createdAt": "2026-12-17T23:34:24.576Z",
-      "lang": null,
-      "authorUsername": "celoalze",
-      "authorName": null,
-      "media": [],
-      "metrics": null,
-      "urls": [],
-      "hashtags": [],
-      "mediaShortUrls": [],
-      "inReplyToId": null,
-      "retweetOf": null,
-      "quoted": null,
-      "repliedTo": null
-    },
-    {
       "id": "47882538164180431",
       "syntheticId": true,
       "text": "Family Zone and Save the Krusty Krab launched a collaboration. Complete missions in sequence across both experiences to claim the free UGC item Hash-Slinging Back Slasher.",
@@ -1267,20 +1418,9 @@
       "repliedTo": null
     }
   ],
-  "lastFetchAt": "2026-12-18T02:42:45.448Z",
-  "lastSuccessAt": "2026-12-18T02:42:45.448Z",
+  "lastFetchAt": "2026-12-18T09:27:04.701Z",
+  "lastSuccessAt": "2026-12-18T09:27:04.701Z",
   "lastError": null,
-  "source": "jina",
-  "sourceErrors": {
-    "ssr": "SSR x.com/celoalze: HTTP 403 (bloqueio/bot-wall)",
-    "rss:nitter.poast.org": "fetch failed",
-    "rss:nitter.privacyredirect.com": "RSS https://nitter.privacyredirect.com/celoalze/rss: HTTP 403",
-    "rss:nitter.tiekoetter.com": "RSS https://nitter.tiekoetter.com/celoalze/rss: nao retornou RSS (anti-bot/bloqueio?)",
-    "rss:nuku.trabun.org": "RSS https://nuku.trabun.org/celoalze/rss: HTTP 403",
-    "rss:nitter.catsarch.com": "RSS https://nitter.catsarch.com/celoalze/rss: HTTP 429",
-    "rss:nitter.kareem.one": "RSS https://nitter.kareem.one/celoalze/rss: HTTP 502",
-    "rss:xcancel.com": "RSS https://xcancel.com/celoalze/rss: HTTP 451",
-    "guest": "Guest: nao consegui extrair o bearer do web client (defina X_GUEST_BEARER)",
-    "syndication": "Syndication: resposta vazia"
-  }
+  "source": "ssr",
+  "sourceErrors": {}
 }
