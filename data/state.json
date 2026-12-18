@@ -1051,6 +1051,51 @@
       "repliedTo": null
     },
     {
+      "id": "499689354170283356",
+      "syntheticId": true,
+      "text": "New Game Server API beta lets tools, pipelines, and AI agents start Team Test or Team Create servers without opening Studio. Send Luau scripts, get results and logs, then stop the server. Available as Open Cloud API.",
+      "createdAt": "2026-12-18T02:42:45.448Z",
+      "lang": null,
+      "authorUsername": "celoalze",
+      "authorName": null,
+      "media": [],
+      "metrics": null,
+      "urls": [],
+      "hashtags": [],
+      "mediaShortUrls": [],
+      "inReplyToId": null,
+      "retweetOf": null,
+      "quoted": null,
+      "repliedTo": null
+    },
+    {
+      "id": "463826131045645341",
+      "syntheticId": true,
+      "text": "New League of Legends and Teamfight Tactics avatar items just hit the Marketplace. The collab celebrates the launches of Wreck the Nexus and Spatula Smackdown, including the Choncc hat and exclusive pieces.",
+      "createdAt": "2026-12-18T02:42:45.448Z",
+      "lang": null,
+      "authorUsername": "celoalze",
+      "authorName": null,
+      "media": [
+        {
+          "type": "photo",
+          "url": null,
+          "previewUrl": "https://pbs.twimg.com/ext_tw_video_thumb/2133586229857746944/pu/img/zlfBQF-tCETvIiEj?format=jpg&name=medium",
+          "alt": null,
+          "width": null,
+          "height": null
+        }
+      ],
+      "metrics": null,
+      "urls": [],
+      "hashtags": [],
+      "mediaShortUrls": [],
+      "inReplyToId": null,
+      "retweetOf": null,
+      "quoted": null,
+      "repliedTo": null
+    },
+    {
       "id": "389773205101940734",
       "syntheticId": true,
       "text": "Giftsplosion returns after 11 years. The classic holiday event starts December 17. Players can hunt free gifts and unlock exclusive avatar items as gift boxes rain down across experiences.",
@@ -1222,8 +1267,8 @@
       "repliedTo": null
     }
   ],
-  "lastFetchAt": "2026-12-17T23:34:24.576Z",
-  "lastSuccessAt": "2026-12-17T23:34:24.576Z",
+  "lastFetchAt": "2026-12-18T02:42:45.448Z",
+  "lastSuccessAt": "2026-12-18T02:42:45.448Z",
   "lastError": null,
   "source": "jina",
   "sourceErrors": {
