@@ -1230,6 +1230,24 @@
       "repliedTo": null
     },
     {
+      "id": "987441061861665362",
+      "syntheticId": true,
+      "text": "Roblox teased possible marketplace releases during Giftsplosion, including potential LimitedU drops. Wearable giftbox accessories will be available, chosen at each Unwrapping Day based on the most popular box design at the time.",
+      "createdAt": "2026-12-18T20:28:36.773Z",
+      "lang": null,
+      "authorUsername": "celoalze",
+      "authorName": null,
+      "media": [],
+      "metrics": null,
+      "urls": [],
+      "hashtags": [],
+      "mediaShortUrls": [],
+      "inReplyToId": null,
+      "retweetOf": null,
+      "quoted": null,
+      "repliedTo": null
+    },
+    {
       "id": "823473500932590515",
       "syntheticId": true,
       "text": "Top Roblox games launched second-wave Christmas events Dec 12. Steal a Brainrot, Grow a Garden, Dead Rails, Murderers VS Sheriffs and Fish It added holiday content and rewards.",
@@ -1283,6 +1301,24 @@
           "height": null
         }
       ],
+      "metrics": null,
+      "urls": [],
+      "hashtags": [],
+      "mediaShortUrls": [],
+      "inReplyToId": null,
+      "retweetOf": null,
+      "quoted": null,
+      "repliedTo": null
+    },
+    {
+      "id": "499689354170283356",
+      "syntheticId": true,
+      "text": "New Game Server API beta lets tools, pipelines, and AI agents start Team Test or Team Create servers without opening Studio. Send Luau scripts, get results and logs, then stop the server. Available as Open Cloud API.",
+      "createdAt": "2026-12-18T20:28:36.773Z",
+      "lang": null,
+      "authorUsername": "celoalze",
+      "authorName": null,
+      "media": [],
       "metrics": null,
       "urls": [],
       "hashtags": [],
@@ -1401,6 +1437,24 @@
       "repliedTo": null
     },
     {
+      "id": "295878772394090089",
+      "syntheticId": true,
+      "text": "Roblox acquired Customuse and Flowstate to expand AI tools. Customuse brings agentic 3D asset creation and editing to Studio and Build, letting agents generate game-ready assets. Flowstate adds video AI expertise for foundation AI validation and quality.",
+      "createdAt": "2026-12-18T20:28:36.773Z",
+      "lang": null,
+      "authorUsername": "celoalze",
+      "authorName": null,
+      "media": [],
+      "metrics": null,
+      "urls": [],
+      "hashtags": [],
+      "mediaShortUrls": [],
+      "inReplyToId": null,
+      "retweetOf": null,
+      "quoted": null,
+      "repliedTo": null
+    },
+    {
       "id": "177456974467218694",
       "syntheticId": true,
       "text": "Roblox is introducing pre-roll video ads that play while games load. Short, mobile-first, skippable after 5 seconds. Creators share the revenue with no code needed. Roblox Plus users avoid them. Testing starts in selected groups and countries.",
@@ -1418,6 +1472,24 @@
           "height": null
         }
       ],
+      "metrics": null,
+      "urls": [],
+      "hashtags": [],
+      "mediaShortUrls": [],
+      "inReplyToId": null,
+      "retweetOf": null,
+      "quoted": null,
+      "repliedTo": null
+    },
+    {
+      "id": "149958594658708193",
+      "syntheticId": true,
+      "text": "Brookhaven RP's Winter Festival starts today. Race down a huge ski mountain, skate the ice rink, and open a daily door on the giant Advent calendar for festive rewards through January 1.",
+      "createdAt": "2026-12-18T20:28:36.773Z",
+      "lang": null,
+      "authorUsername": "celoalze",
+      "authorName": null,
+      "media": [],
       "metrics": null,
       "urls": [],
       "hashtags": [],
@@ -1455,6 +1527,24 @@
       "repliedTo": null
     },
     {
+      "id": "93894939229379495",
+      "syntheticId": true,
+      "text": "Your personalized 2026 Roblox Replay is live. It highlights games played for 10+ minutes, friends you spent time with, and activity insights from January 1 to November 30. Check the app notification or Home banner, or visit the web version.",
+      "createdAt": "2026-12-18T20:28:36.773Z",
+      "lang": null,
+      "authorUsername": "celoalze",
+      "authorName": null,
+      "media": [],
+      "metrics": null,
+      "urls": [],
+      "hashtags": [],
+      "mediaShortUrls": [],
+      "inReplyToId": null,
+      "retweetOf": null,
+      "quoted": null,
+      "repliedTo": null
+    },
+    {
       "id": "47882538164180431",
       "syntheticId": true,
       "text": "Family Zone and Save the Krusty Krab launched a collaboration. Complete missions in sequence across both experiences to claim the free UGC item Hash-Slinging Back Slasher.",
@@ -1473,8 +1563,8 @@
       "repliedTo": null
     }
   ],
-  "lastFetchAt": "2026-12-18T15:56:00.097Z",
-  "lastSuccessAt": "2026-12-18T15:56:00.097Z",
+  "lastFetchAt": "2026-12-18T20:28:36.773Z",
+  "lastSuccessAt": "2026-12-18T20:28:36.773Z",
   "lastError": null,
   "source": "jina",
   "sourceErrors": {
