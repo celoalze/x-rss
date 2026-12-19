@@ -1275,6 +1275,24 @@
       "repliedTo": null
     },
     {
+      "id": "876386545208317791",
+      "syntheticId": true,
+      "text": "Roblox Reality limited early preview is live for select US Roblox Plus subscribers 13+. AI Video World Model restyles live gameplay frames in real time for photorealistic visuals. Original physics, logic and multiplayer stay the same. In select sessions of popular games.",
+      "createdAt": "2026-12-19T15:50:57.742Z",
+      "lang": null,
+      "authorUsername": "celoalze",
+      "authorName": null,
+      "media": [],
+      "metrics": null,
+      "urls": [],
+      "hashtags": [],
+      "mediaShortUrls": [],
+      "inReplyToId": null,
+      "retweetOf": null,
+      "quoted": null,
+      "repliedTo": null
+    },
+    {
       "id": "845985188936306103",
       "syntheticId": true,
       "text": "Headless Roblox Studio is now in Early Access. AI agents can run Studio without a window, using less memory and CPU so you can run more in parallel. Connect via MCP to open, edit, playtest, and save places in the background. Check Early Access Programs in account settings.",
@@ -1662,12 +1680,12 @@
       "repliedTo": null
     }
   ],
-  "lastFetchAt": "2026-12-19T10:40:58.913Z",
-  "lastSuccessAt": "2026-12-19T10:40:58.913Z",
+  "lastFetchAt": "2026-12-19T15:50:57.742Z",
+  "lastSuccessAt": "2026-12-19T15:50:57.742Z",
   "lastError": null,
   "source": "jina",
   "sourceErrors": {
-    "ssr": "SSR: nenhum tweet no HTML do perfil (layout mudou ou bloqueio silencioso)",
+    "ssr": "SSR x.com/celoalze: HTTP 403 (bloqueio/bot-wall)",
     "rss:nitter.poast.org": "fetch failed",
     "rss:nitter.privacyredirect.com": "RSS https://nitter.privacyredirect.com/celoalze/rss: HTTP 403",
     "rss:nitter.tiekoetter.com": "RSS https://nitter.tiekoetter.com/celoalze/rss: nao retornou RSS (anti-bot/bloqueio?)",
