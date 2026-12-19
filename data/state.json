@@ -1365,6 +1365,24 @@
       "repliedTo": null
     },
     {
+      "id": "628265390055565136",
+      "syntheticId": true,
+      "text": "Roblox acquired Customuse and Flowstate to expand AI tools. Customuse adds prompt-based 3D asset generation and editing to Studio and Build with MCP support. Flowstate brings video AI to improve quality checks for 3D models.",
+      "createdAt": "2026-12-19T19:46:06.876Z",
+      "lang": null,
+      "authorUsername": "celoalze",
+      "authorName": null,
+      "media": [],
+      "metrics": null,
+      "urls": [],
+      "hashtags": [],
+      "mediaShortUrls": [],
+      "inReplyToId": null,
+      "retweetOf": null,
+      "quoted": null,
+      "repliedTo": null
+    },
+    {
       "id": "512214033590146131",
       "syntheticId": true,
       "text": "New League of Legends and Teamfight Tactics avatar items just hit the Marketplace. The collab celebrates the launches of Wreck the Nexus and Spatula Smackdown, including the Choncc hat and exclusive pieces. Video 7",
@@ -1678,10 +1696,28 @@
       "retweetOf": null,
       "quoted": null,
       "repliedTo": null
+    },
+    {
+      "id": "33909987108077810",
+      "syntheticId": true,
+      "text": "KPop Demon Hunters has joined the Roblox IP License Catalog. Creators can now apply to create officially licensed UGC items for the franchise. Applications are open.",
+      "createdAt": "2026-12-19T19:46:06.876Z",
+      "lang": null,
+      "authorUsername": "celoalze",
+      "authorName": null,
+      "media": [],
+      "metrics": null,
+      "urls": [],
+      "hashtags": [],
+      "mediaShortUrls": [],
+      "inReplyToId": null,
+      "retweetOf": null,
+      "quoted": null,
+      "repliedTo": null
     }
   ],
-  "lastFetchAt": "2026-12-19T15:50:57.742Z",
-  "lastSuccessAt": "2026-12-19T15:50:57.742Z",
+  "lastFetchAt": "2026-12-19T19:46:06.876Z",
+  "lastSuccessAt": "2026-12-19T19:46:06.876Z",
   "lastError": null,
   "source": "jina",
   "sourceErrors": {
